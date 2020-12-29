@@ -2,4 +2,4 @@ Greetings, my name is Michael. I like wizards, and dragons, and making games. So
 
 This is where I'll be putting the documentation for all of the things that I make, or at least, some of the things that I make.
 
- - [[emu/Home.md|Emu]] - a Windows Forms UI mimic
+ - [[Emu|emu/Emu.md]] - a Windows Forms UI mimic
