@@ -23,4 +23,4 @@ Luminous Chickens was written using **GameMaker Studio 2.3.** You can make the c
 
 [[media/screenshot0.png]]
 
-[[teapot.png|height=120]]
+[[media/teapot.png|height=120]]
