@@ -104,7 +104,7 @@ Define a spot light. Spot lights can be though of as a combination of point and 
 
 The **color** is the color of the light source. The **x**, **y**, and **z** parameters are a vector representing the light's position in space.The **dx**, **dy**, and **dz** parameters are a vector representing the direction in which the light is pointing.
 
-The **radius** is the maximum distance from the light which the light will have any influence; beyond this, the light will have no affect. The **angle** is the angle of the cone of light between the center of the beam and the edge (i.e., half of the total angle of the beam), in degrees. Much like the inner radius of a point light (see above), spot lights can optionally have an inner angle to their cone inside which everything will be fully illuminated. Set this equal to the outer angle for a hard cutoff between light and darkness.
+The **radius** is the maximum distance from the light which the light will have any influence; beyond this, the light will have no effect. The **angle** is the angle of the cone of light between the center of the beam and the edge (i.e., half of the total angle of the beam), in degrees. Much like the inner radius of a point light (see above), spot lights can optionally have an inner angle to their cone inside which everything will be fully illuminated. Set this equal to the outer angle for a hard cutoff between light and darkness.
 
 ### cluck_set_light_disable(index)
 
