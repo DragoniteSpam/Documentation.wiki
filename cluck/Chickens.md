@@ -21,6 +21,6 @@ The documentation for **Luminous Chickens** can be found on the following pages:
 
 Luminous Chickens was written using **GameMaker Studio 2.3.** You can make the code work in previous versions, but at this point in time I recommend just using 2.3.
 
-[[screenshot0.png|height=120]] [[screenshot1.png|height=120]]
+[[media/screenshot0.png]]
 
-[[screenshot2.png|height=120]] [[teapot.png|height=120]]
+[[teapot.png|height=120]]
