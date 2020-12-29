@@ -15,3 +15,5 @@ Emu makes heavy use of the GameMaker Language 2.3 features (particularly structs
  - [itch.io](https://dragonite.itch.io/emu-ui-for-gamemaker)
  - [GameMaker Marketplace](https://marketplace.yoyogames.com/assets/9204/emuui)
  - [Github](https://github.com/DragoniteSpam/Emu)
+
+[[media/render_surface.png]]
