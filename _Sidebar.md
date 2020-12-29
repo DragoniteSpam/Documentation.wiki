@@ -1,15 +1,17 @@
 # Table of Contents
 
-[[Home]]
+[[Documentation Home|Home]]
 
-## API
-<details><summary>Classes</summary>
+## Emu
+<details><summary><b>Classes</b></summary>
 
-### Main Classes
+#### Main Classes
+
 - [[EmuCore]]
 - [[EmuCallback]]
 
-### Element Classes
+#### Element Classes
+
 - [[EmuBitfield]]
 - [[EmuBitfieldOption]]
 - [[EmuButton]]
@@ -25,13 +27,7 @@
 - [[EmuTabGroup]]
 - [[EmuText]]
 
-### Enums
-
- - [[E_BitfieldOrientations]]
- - [[E_InputTypes]]
- - [[E_ListEntryTypes]]
-
-### Others
+#### Other Classes
 
 - [[EmuActiveElement]]
 - [[EmuDialog]]
@@ -40,8 +36,30 @@
 
 </details>
 
-### Other Information
+<details><summary><b>Enums</b></summary>
+
+ - [[E_BitfieldOrientations]]
+ - [[E_InputTypes]]
+ - [[E_ListEntryTypes]]
+
+</details>
+
+</details>
+
+<details><summary><b>Other Information</b></summary>
 
  - [[Code Naming Convention]]
  - [[Emu Default Macros]]
  - [[Font Setup]]
+
+</details>
+
+## Luminous Chickens
+
+<details><summary><b>Contents</b></summary>
+
+ - [[Shaders]]
+ - [[Functions]]
+ - [[How Lighting Works]]
+
+</details>
