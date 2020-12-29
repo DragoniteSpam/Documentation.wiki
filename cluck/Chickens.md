@@ -21,6 +21,16 @@ The documentation for **Luminous Chickens** can be found on the following pages:
 
 Luminous Chickens was written using **GameMaker Studio 2.3.** You can make the code work in previous versions, but at this point in time I recommend just using 2.3.
 
+## Notes
+
+ - Knowledge of how 3D lighting works is strongly recommended. See the [[About Lighting|ChickenLighting]] page.
+
+## Credits
+
+ - The chicken icon and walking sprite was created by [@alemunin](https://twitter.com/alemunin)
+ - The 3D meshes in the demo were created by [kenney.nl](https://kenney.nl/assets/nature-kit)
+ - The skybox in the demo was created by [Spiney](https://opengameart.org/content/cloudy-skyboxes)
+
 [[media/screenshot0.png]]
 
 [[media/teapot.png|height=120]]
