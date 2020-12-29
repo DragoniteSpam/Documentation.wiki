@@ -8,7 +8,11 @@ To get started, download the YYMP from any of the sources listed and import it i
 
 ### Documentation
 
-is something I should make time to write one of these days.
+The documentation for **Luminous Chickens** can be found on the following pages:
+
+ - [[About Lighting|ChickenLighting]]
+ - [[API Functions|ChickenFunctions]]
+ - [[About Shaders|ChickenShaders]]
 
 ### Links
 
