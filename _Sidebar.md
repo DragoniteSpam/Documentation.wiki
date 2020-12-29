@@ -2,7 +2,7 @@
 
 [[Documentation Home|Home]]
 
-## Emu
+## [[Emu]]
 <details><summary><b>Classes</b></summary>
 
 #### Main Classes
@@ -54,7 +54,7 @@
 
 </details>
 
-## Luminous Chickens
+## [[Luminous Chickens|Chickens]]
 
 <details><summary><b>Contents</b></summary>
 
