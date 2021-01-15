@@ -63,3 +63,7 @@
  - [[How Lighting Works]]
 
 </details>
+
+## Other Stuff
+
+ - [[Collections]]
