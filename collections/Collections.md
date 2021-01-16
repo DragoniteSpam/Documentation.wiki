@@ -126,3 +126,15 @@ Returns the number of elements in the collection. (This is not necessarily the s
 ## Modifications
 
 Depending on your usage, you may wish to delete elements by setting them to undefined (and keeping a separate insertion index) without shifting the remaining elements down. (This is useful for things such as indexing instances or structs, where checking for undefined elements is trivial.)
+
+## Config Macros
+
+There are a few settings you can mess with.
+
+#### COLLECTION_BASE_SIZE
+
+The starting size which collections are initialized to. The default is 100; this should be fine. Using a smaller initial size will cause collections to re-allocate memory more frequently.
+
+#### COLLECTION_WARNINGS
+
+Whether to show warnings for certain invalid operations (e.g. trying to read outside the bounds of a collection) or not. Turning these off will cause the program to crash with the expected error messages instead.
