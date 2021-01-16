@@ -35,7 +35,11 @@ Creates a new collection.
 
 Add stuff to the collection.
 
-### ds_collection_add(collection, value1, value2...)
+### ds_collection_as_array(collection)
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| collection     | ds_collection  | The collection to convert to an array |
 
 *Returns: N/A*
 
@@ -43,11 +47,20 @@ Returns an array containing everything in the collection.
 
 ### ds_collection_clear(collection)
 
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| collection     | ds_collection  | The collection to clear |
+
 *Returns: N/A*
 
 Clears the collection. Everything that used to be in it will be gone.
 
 ### ds_collection_delete(collection, index)
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| collection     | ds_collection  | The collection to delete from |
+| index          | int            | The index in the collection to delete |
 
 *Returns: N/A*
 
@@ -55,11 +68,21 @@ Removes the item at the specified index in the collection. Everything after will
 
 ### ds_collection_delete_value(collection, value)
 
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| collection     | ds_collection  | The collection to delete from |
+| value          | *              | The value to search for and delete |
+
 *Returns: N/A*
 
 Searches the collection sequentially for the specified value. If found, it will be deleted. If there are more than one of the same item in the collection, the first one will be deleted.
 
 ### ds_collection_get(collection, index)
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| collection     | ds_collection  | The collection to return a value from |
+| index          | int            | The index in the collection to return the value of |
 
 *Returns: \**
 
@@ -67,17 +90,31 @@ Returns the value stored at the specified index.
 
 ### ds_collection_pop(collection)
 
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| collection     | ds_collection  | The collection to pop the top element from |
+
 *Returns: \**
 
 Removes the last element form the collection, and returns it.
 
 ### ds_collection_set(collection, index, value)
 
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| collection     | ds_collection  | The collection to set a value in |
+| index          | int            | The index in the collection to set the value of |
+| value          | *              | The value to be set |
+
 *Returns: N/A*
 
 God, I hate writing documentation.
 
 ### ds_collection_size(collection)
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| collection     | ds_collection  | The collection to evaluate the size of |
 
 *Returns: integer*
 
