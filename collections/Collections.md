@@ -4,6 +4,10 @@ Arrays and lists store their contents in sequential order, which makes the thing
 
 That's the long way of saying collections are basically ds_lists re-implemented using arrays.
 
+## Relevant Links
+
+ - [itch.io](https://dragonite.itch.io/ds-collections)
+
 ## Performance
 
 The demo that comes with **collections** includes a performance test so you can see how long it takes to perform basic operations on arrays vs lists vs collections, but the exact values will depend on your CPU and memory bandwidth/latency so they're not of much value between individuals.
