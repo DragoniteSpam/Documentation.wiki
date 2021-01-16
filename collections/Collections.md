@@ -11,7 +11,7 @@ The demo that comes with **collections** includes a performance test so you can 
 Instead, here's the performance of lists and collections compared to an array. Lower numbers are obviously better.
 
 | Task | Arrays | Lists | Collections |
-| :- | :- | :- |
+| :- | :- | :- | :- |
 | Adding (Pushing) | 1.00x | 0.012x | 0.33x |
 | Delete Element | 1.00x | 0.988x | 1.45x |
 | Get | 1.00x | 1.07x | 3.03x |
