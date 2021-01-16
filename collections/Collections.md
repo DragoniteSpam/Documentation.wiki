@@ -19,6 +19,8 @@ Instead, here's the performance of lists and collections compared to an array. L
 
 As is often the case, using the YYC dramatically outperforms the VM, particularly with adding. Which is good, because that's the main point.
 
+The main draw of this is fast addition and garbage collection.
+
 ### ds_collection_create()
 
 *Returns: new collection*
@@ -120,3 +122,7 @@ God, I hate writing documentation.
 *Returns: integer*
 
 Returns the number of elements in the collection. (This is not necessarily the same as the amount of space allocated for the collection.)
+
+## Modifications
+
+Depending on your usage, you may wish to delete elements by setting them to undefined (and keeping a separate insertion index) without shifting the remaining elements down. (This is useful for things such as indexing instances or structs, where checking for undefined elements is trivial.)
