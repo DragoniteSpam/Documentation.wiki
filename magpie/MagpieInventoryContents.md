@@ -63,3 +63,23 @@ You may specify your own sorting function. Sorting functions should take two Ite
     function(a, b) {
         return a.quantity > b.quantity;
     }
+
+If no sorting function is provided to the method, the array will be stored in a random order.
+
+### MagpieInventory::GetPockets(sort_function*)
+
+*Returns: Array<\*>*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| sort_function  | *              | A function to sort the list by; see below (optional, ignored if not provided) |
+
+Returns an array containing every item pocket in the inventory.
+
+You may specify your own sorting function. Sorting functions should take two item pockets as parameters (those being whatever you used when you added an item to one), and return a -1, 0, or +1 depending on which value is to be listed first. For example, a common general sorting function might be:
+
+    function(a, b) {
+        return a > b;
+    }
+
+If no sorting function is provided to the method, the array will be stored in a random order.
