@@ -68,6 +68,7 @@
 
  - [[Toon Shaders|ChickenToon]]
  - [[Functions|ChickenToonFunctions]]
+ - [[How Toon Shading Works|ChickenToonLighting]]
 
 </details>
 
