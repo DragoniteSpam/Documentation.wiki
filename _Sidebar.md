@@ -64,6 +64,15 @@
 
 </details>
 
+## [[Magpie Inventory|Magpie]]
+
+<details><summary><b>Contents</b></summary>
+
+ - [[Basic Inventory Management|MagpieBasicManagement]]
+ - [[Getting Inventory Contents|MagpieInventoryContents]]
+
+</details>
+
 ## Other Stuff
 
  - [[Collections]]
