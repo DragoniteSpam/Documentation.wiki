@@ -1,5 +1,7 @@
 These are the basic inventory management functions of Magpie. Magpie makes use of a single struct, which contains several methods.
 
+Magpie makes some use of [generic programming](https://en.wikipedia.org/wiki/Generic_programming) (hence why I keep calling it that). The exact data you input into it doesn't much matter as long as it's the general shape that it expects.
+
 ### new MagpieInventory()
 
 *Constructor*
