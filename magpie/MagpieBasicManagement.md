@@ -1,12 +1,12 @@
 These are the basic inventory management functions of Magpie. Magpie makes use of a single struct, which contains several methods.
 
-#### new MagpieInventory()
+### new MagpieInventory()
 
 *Constructor*
 
 Create an inventory. No other initial setup is needed.
 
-#### MagpieInventory::Add(item, quantity*, pocket*)
+### MagpieInventory::Add(item, quantity*, pocket*)
 
 *Returns: N/A*
 
@@ -26,7 +26,7 @@ Likewise, the item pocket can be anything, but unless you want your code to be a
 
 The quantity is the number of items you want to add.
 
-#### MagpieInventory::Remove(item, quantity*)
+### MagpieInventory::Remove(item, quantity*)
 
 *Returns: N/A*
 
@@ -39,13 +39,13 @@ Remove an item from the inventory. See the above rules for what an item should b
 
 The quantity is the number of items you want to remove.
 
-#### MagpieInventory::Clear()
+### MagpieInventory::Clear()
 
 *Returns: N/A*
 
 Erase everything in the inventory.
 
-#### MagpieInventory::SetStackingMode(mode)
+### MagpieInventory::SetStackingMode(mode)
 
 *Returns: N/A*
 
@@ -79,7 +79,7 @@ Setting the stacking mode to `false` will cause items to be listed individually 
     Stick
     Stick
 
-#### MagpieInventory::Get(item)
+### MagpieInventory::Get(item)
 
 *Returns: { item, quantity } or undefined*
 
