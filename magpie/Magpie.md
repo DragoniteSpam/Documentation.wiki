@@ -1,5 +1,3 @@
-## Magpie
-
 My quest to name all of my tools after birds continues.
 
 Sometimes you just need a nice, easy-to-use inventory system which lets you categorize, stack, and otherwise organize items for your GameMaker game. Here you go!
