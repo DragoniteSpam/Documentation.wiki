@@ -64,6 +64,13 @@
 
 </details>
 
+<details><summary><b>Toon Chickens</b></summary>
+
+ - [[Toon Shaders|ChickenToon]]
+ - [[Functions|ChickenToonFunctions]]
+
+</details>
+
 ## [[Magpie Inventory|Magpie]]
 
 <details><summary><b>Contents</b></summary>
