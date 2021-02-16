@@ -16,6 +16,7 @@ Magpie was written using **GameMaker Studio 2.3.1.** It relies on some of the la
 ### Documentation
 
  - [Basic Inventory Management](MagpieBasicManagement)
+ - [Getting Inventory Contents](MagpieInventoryContents)
 
 ## Credits
 
