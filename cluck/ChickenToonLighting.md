@@ -2,6 +2,12 @@ As with the [[basic lighting effects|ChickenLighting]], I've spent a *lot* of ti
 
 These, of course, build off of a long line of [other shader videos](https://www.youtube.com/playlist?list=PL_hT--4HOvrdkihto8Xu7hhp1-5Gj8zsa) I've done in the past. **This is not entry-level stuff.**
 
+The first video was made by someone else, and is a FANTASTIC primer on how toon shaders work.
+
+[![YouTube](https://i.ytimg.com/vi/mnxs6CR6Zrk/hqdefault.jpg)](https://www.youtube.com/watch?v=mnxs6CR6Zrk)
+
+The other ones in this list were made by me.
+
 [![YouTube](https://i.ytimg.com/vi/OMDpMSKwtec/hqdefault.jpg)](https://www.youtube.com/watch?v=OMDpMSKwtec)
 
 [![YouTube](https://i.ytimg.com/vi/HpdQoNmOLy0/hqdefault.jpg)](https://www.youtube.com/watch?v=HpdQoNmOLy0)
