@@ -1,0 +1,1 @@
+Once in a while, you might find yourself wanting to allow the user to drag and drop files from Windows Explorer (or the desktop, or elsewhere) onto the program window. GameMaker doesn't have a built-in way to let us do that. Fortunately, we're allowed to link DLLs, meaning on Windows we can go around GameMaker to do (almost) anything we want.
