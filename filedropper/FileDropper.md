@@ -8,7 +8,7 @@ Starting in GameMaker Studio 2.3, the system can be initialized automatically an
 
 It's on Itch:
 
- - [itch.io](https://dragonite.itch.io/ds-collections)
+ - [itch.io](https://dragonite.itch.io/drag-and-drop-files-into-gamemaker-games)
 
 There's a Marketplace version but it's pretty out-of-date and, honestly, the Marketplace is a complete mess that I don't have time to deal with.
 
