@@ -58,9 +58,9 @@
 
 <details><summary><b>Contents</b></summary>
 
- - [[Shaders]]
- - [[Functions]]
- - [[How Lighting Works]]
+ - [[Shaders|ChickenShaders]]
+ - [[Functions|ChickenFunctions]]
+ - [[How Lighting Works|ChickenLighting]]
 
 </details>
 
