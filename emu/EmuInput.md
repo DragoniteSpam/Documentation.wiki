@@ -1,6 +1,6 @@
 A class for creating a text input field element.
 
-<img src="screenshots/input.png" title="If anybody has that nickname attributed to you in real life, I'm sorry."/>
+<img src="media/input.png" title="If anybody has that nickname attributed to you in real life, I'm sorry."/>
 
 *Two input fields which the user may type a player name into.*
 

@@ -1,6 +1,6 @@
 A radio array is a collection of options, of which only one may be selected at any given time. They are useful for settings which much exist in one of a finite number of discrete states.
 
-<img src="screenshots/radio_buttons.png" title="Even my GUI tools support 3D." width="640"/>
+<img src="media/radio_buttons.png" title="Even my GUI tools support 3D." width="640"/>
 
 *A horizontal radio array.*
 
