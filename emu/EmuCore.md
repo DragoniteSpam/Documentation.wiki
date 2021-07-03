@@ -106,6 +106,12 @@ Use this to activate the UI element (e.g. enable typing in a text input field).
 
 Use this to check if the element is currently interactive. Elements will not be interactive if they have been explicitly disabled, or if there is another element (e.g. a dialog window) blocking them.
 
+### EmuCore::GetMouseOver()
+
+*Returns: boolean*
+
+Use this to check if the mouse cursor is currently hovering over the bounds of an element.
+
 ## Example
 
 ```gml
