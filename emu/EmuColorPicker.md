@@ -22,7 +22,7 @@ Upon clicking the colored rectangle, a dialog containing an RGB axis and a hex c
 
 ### EmuColorPicker::SetInputBoxPosition(vx1, vy1, vx2, vy2)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -35,7 +35,7 @@ By default the box which the user types text into occupies the rightmost half of
 
 ### EmuColorPicker::SetAlphaUsed(alpha_used)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |

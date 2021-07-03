@@ -33,7 +33,7 @@ By default, bitfields are oriented horizontally.
 
 ### EmuBitfield::AddOptions(elements)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -45,7 +45,7 @@ If you specify one or more EmuBitfieldOptions, they will be added on their own. 
 
 ### EmuBitfield::SetFixedSpacing(spacing)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -55,7 +55,7 @@ Use this to define fixed spacing for each of the field buttons in the bitfield. 
 
 ### EmuBitfield::SetAutoSpacing()
 
-*Returns: N/A*
+*Returns: self*
 
 Use this to define automatic spacing for each of the field buttons in the bitfield. If automatic spacing is enabled, the width or height of the field buttons (depending on the orientation) will expand or contract to fill the bounds of the element.
 

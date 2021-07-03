@@ -29,7 +29,7 @@ The minimum and maximum values of the progress bar will automatically be sorted,
 
 ### EmuProgressBar::SetIntegersOnly(integers_only)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |

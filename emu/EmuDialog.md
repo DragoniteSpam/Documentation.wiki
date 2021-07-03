@@ -26,7 +26,7 @@ Dialog windows are placed on the screen automatically when spawned.
 
 ### EmuDialog::SetCallback(callback)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -38,7 +38,7 @@ By default, the close button callback simply calls the dialog's `Close()` method
 
 ### EmuDialog::Close()
 
-*Returns: N/A*
+*Returns: self*
 
 Close the dialog window. If there are any dialog windows on top of it, they will be closed automatically and you will not need to call this method for each of them.
 

@@ -31,7 +31,7 @@ Note that this is not a "true" text field and other common operations such as se
 
 ### EmuInput::SetInputBoxPosition(vx1, vy1, vx2, vy2)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -44,7 +44,7 @@ By default the box which the user types text into occupies the rightmost half of
 
 ### EmuInput::SetValue(value)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -54,7 +54,7 @@ Sets the value inside the input box. If you pass it a value that is not a string
 
 ### EmuInput::SetRealNumberBounds(lower, upper)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -65,7 +65,7 @@ Define the lower and upper bounds for real-number input types (integers, real nu
 
 ### EmuInput::SetMultiLine(multi_line)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -77,7 +77,7 @@ When this setting is enabled, a character counter will be drawn in the bottom-ri
 
 ### EmuInput::SetRequireConfirm(confirm)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |

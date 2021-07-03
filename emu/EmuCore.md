@@ -1,5 +1,7 @@
 Emu uses a "container" system, which lets you add elements to a container and recursively update and draw all of its contents. EmuCore is the main container object which you will want to add contents to.
 
+All methods (execpt for `::Render()` and `::Destroy()`) which wouldn't ordinarily have a use for return values return themselves; this can be useful if you want to chain method calls together.
+
 Note that all container contents will be drawn **relative to their containers.**
 
 ## Constructor 
@@ -17,7 +19,7 @@ Note that all container contents will be drawn **relative to their containers.**
 
 ### EmuCore::AddContent(elements)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -29,7 +31,7 @@ You would normally position elements manually, but if you would like elements to
 
 ### EmuCore::RemoveContent(elements)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -39,7 +41,7 @@ Use this to remove sub-elements from the container. This may be a single element
 
 ### EmuCore::SetNext(element)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -49,7 +51,7 @@ If a "next" element is defined, pressing the Tab key with the current element ac
 
 ### EmuCore::SetPrevious(element)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -70,7 +72,7 @@ Use this to retrieve the height of the container.
 | base_x         | real           | (optional) The position on the `x` axis that the container and its contents will be drawn |
 | base_y         | real           | (optional) The position on the `y` axis that the container and its contents will be drawn |
 
-*Returns: N/A*
+*Returns: self*
 
 Use this to draw the container and all of its contents. All contents will be drawn relative to their container. If no coordinates are specified, they will default to `0`.
 
@@ -82,7 +84,7 @@ The garbage collector will automatically remove some types of data, but not othe
 
 ### EmuCore::SetInteractive(interactive)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -94,7 +96,7 @@ If you wish to deactivate an element and also prevent it from being rendered (ef
 
 ### EmuCore::Activate()
 
-*Returns: N/A*
+*Returns: self*
 
 Use this to activate the UI element (e.g. enable typing in a text input field).
 

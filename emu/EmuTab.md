@@ -20,7 +20,7 @@ Use this to check if a tab currently has focus.
 
 ### EmuTab::RequestActivate()
 
-*Returns: N/A*
+*Returns: self*
 
 Use this to activate the tab, making its contents visible and hiding the previously active tab. This method is simply a mirror for [EmuTabGroup::RequestActivateTab](https://github.com/DragoniteSpam/Emu/wiki/EmuTabGroup#emutabgrouprequestactivatetabtab), but object-oriented purists may wish to use this method instead.
 

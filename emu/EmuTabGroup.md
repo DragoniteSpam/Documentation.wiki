@@ -21,7 +21,7 @@ When creating a tab group, you specify the number of rows of tabs (`1` is fine, 
 
 ### EmuTabGroup::AddTabs(row, tabs)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -34,7 +34,7 @@ By default, the first tab added will be activated.
 
 ### EmuTabGroup::RequestActivateTab(tab)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |

@@ -43,7 +43,7 @@ Returns the surface belonging to the render surface. Ideally this is not needed 
 
 ### EmuRenderSurface::SetRecreate(recreate)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -57,7 +57,7 @@ EmuRenderSurfaces are intended to operate autonomously after creation, but if yo
 
 ### EmuRenderSurface::SetRender(render)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -65,7 +65,7 @@ EmuRenderSurfaces are intended to operate autonomously after creation, but if yo
 
 ### EmuRenderSurface::SetStep(step)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |

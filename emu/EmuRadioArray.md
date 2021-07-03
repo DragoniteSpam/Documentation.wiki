@@ -23,7 +23,7 @@ A radio array is a collection of options, of which only one may be selected at a
 
 ### EmuRadioArray::AddOptions(elements)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -33,7 +33,7 @@ Use this to add options to a radio array. If you provide a single string, it wil
 
 ### EmuRadioArray::SetColumns(column_capacity, column_width)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |

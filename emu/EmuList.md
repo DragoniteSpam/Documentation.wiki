@@ -24,7 +24,7 @@ Lists need no introduction: they contain a series of elements, one or more of wh
 
 ### EmuList::AddEntries(entries)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -38,7 +38,7 @@ This method is only usable if you have not specified an external list to be used
 
 ### EmuList::SetList(list)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -48,7 +48,7 @@ Lists may optionally take an index of an existing ds_list to populate its entrie
 
 ### EmuList::SetVacantText(text)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -58,7 +58,7 @@ You may use this method to set text to be drawn in place of an empty list.
 
 ### EmuList::Clear()
 
-*Returns: N/A*
+*Returns: self*
 
 Removes all entries from the list. This method is only usable if you have not specified an external list to be used.
 
@@ -74,13 +74,13 @@ Find whether or not a specific index in the list is currently selected.
 
 ### EmuList::ClearSelection()
 
-*Returns: N/A*
+*Returns: self*
 
 Deselects all entries in the list.
 
 ### EmuList::Select(index, update_position)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -91,7 +91,7 @@ Select an index in the list. If `update_position` is true, the list will scroll 
 
 ### EmuList::Deselect(index)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -101,7 +101,7 @@ Deselect an index in the list.
 
 ### EmuList::SetEntryTypes(index)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -113,7 +113,7 @@ Note that attempting to render a list of structs or instances which do not have 
 
 ### EmuList::SetCallbackDouble(callback)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -123,7 +123,7 @@ Set the callback function for when an element in the list is double-clicked. The
 
 ### EmuList::SetCallbackMiddle(callback)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -133,7 +133,7 @@ Set the callback function for when an element in the list is middle-clicked. The
 
 ### EmuList::SetMultiSelect(multi_select, auto_select, toggle_select)
 
-*Returns: N/A*
+*Returns: self*
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
