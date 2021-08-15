@@ -2,7 +2,7 @@ Once in a while, you might find yourself wanting to allow the user to drag and d
 
 This is a Windows-only extension. If there's a need, I'll see about writing a Linux version. (I probably won't do it for free.) I have zero interest in Apple computers.
 
-Starting in GameMaker Studio 2.3, the system can be initialized automatically and you don't have to call an `init` function from anywhere. Rejoice. You do, however, need to disable the filesystem sandbox (found in Game Options > Windows) if you want to actually be able to use the dropped files, however.
+Starting in GameMaker Studio 2.3, the system can be initialized automatically and you don't have to call an `init` function from anywhere. Rejoice. You do, however, need to disable the filesystem sandbox (found in Game Options > Windows) if you want to actually be able to use the dropped files.
 
 ## Relevant Links
 
