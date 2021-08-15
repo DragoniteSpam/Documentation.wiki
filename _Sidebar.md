@@ -85,3 +85,4 @@
 
  - [[Collections]]
  - [[File Dropper|FileDropper]]
+ - [[Sprite Atlas|SpriteAtlas]]
