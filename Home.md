@@ -12,3 +12,4 @@ Smaller projects:
  - [[Collections]] - garbage-collected ds_lists
  - [[File Dropper|FileDropper]] - drag and drop files onto the program window
  - [[Sprite Atlas|SpriteAtlas]] - combine sprites into a single image
+ - [[Snowy Snow|SnowySnow]] - 3D shader for accumulating snow on the tops of objects
