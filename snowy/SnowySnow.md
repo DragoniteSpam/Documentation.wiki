@@ -95,3 +95,8 @@ You don't really have to worry about this one.
 
 ## Credits
 
+ - The chicken walking sprite was created by [@alemunin](https://twitter.com/alemunin)
+ - The rock meshes in the demo were created by [polyhaven.com](https://polyhaven.com/a/rock_moss_set_01)
+ - The snow texture in the demo was also created by polyhaven.com (although I honestly can't remember which one it was)
+ - The skybox in the demo was created by [Spiney](https://opengameart.org/content/cloudy-skyboxes)
+ - The iconigraphy is based on Snow by Loritas Aventura from the Noun Project
