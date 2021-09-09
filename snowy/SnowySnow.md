@@ -15,6 +15,8 @@ Snowy Snow was written using **GameMaker Studio 2.3.4.** It relies on some of th
 
 There's not too much to this one.
 
+I'm going to refer to the texture that you blend onto the objects as "snow," but you can use it for other things. Moss comes to mind; see the demo program.
+
 ### snowy_snow_apply(shader)
 
 *Returns: N/A*
@@ -23,7 +25,7 @@ There's not too much to this one.
 | :-             | :-             | :- |
 | shader         | shader         | The shader that you would like to apply. The only default option is `shd_snowy_snow`. |
 
-Description...
+Enables the shader, and sets the appropriate shader uniforms. Use in place of `shader_set` unless you want to set the uniforms yourself.
 
 ### snowy_snow_color(color, alpha)
 
@@ -34,7 +36,9 @@ Description...
 | color          | color          | The color that the snow is to be blended with. |
 | alpha          | real           | The maximum intensity of the blended snow. |
 
-Description...
+If you want to tint the snow with some other color, you can use this function. In addition, the alpha value will determine the maximum blending of the snow texture with its base surface (eg an alpha value of 0.5 will mean that sky-facing faces are only 50% blended with the snow).
+
+Yellow snow, etc etc etc.
 
 ### snowy_snow_cutoff(minor_cutoff, [major_cutoff])
 
@@ -42,10 +46,10 @@ Description...
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
-| minor_cutoff   | real           | The angle where the snow begins to fade out. |
+| minor_cutoff   | real           | The angle where the snow begins to fade out, in degrees. |
 | major_cutoff   | real           | The angle where the snow finishes fading out. Optional; defaults to the same value as `minor_cutoff`. |
 
-Description...
+The cutoff is the angle after which the snow will disappear. You can also specify major and minor cutoff angles, which will cause the snow to fade smoothly on slopes rather than disappearing all at once. The angles should be in degrees; I recommend values somewhere between 30 and 45.
 
 ### snowy_snow_texture(texture)
 
@@ -55,7 +59,7 @@ Description...
 | :-             | :-             | :- |
 | texture        | texture        | The texture that you would like to apply to the snow. Note that this needs to be a texture, and not a sprite or surface resource. |
 
-Description...
+The snow texture itself. [Polyhaven](https://polyhaven.com/) has a number of good ones (warning: 4k textures use a lot of memory).
 
 ### snowy_snow_up(xup, yup, zup)
 
@@ -67,7 +71,7 @@ Description...
 | yup            | real           | The y component of the direction that will receive maximal blending with the snow. |
 | zup            | real           | The z component of the direction that will receive maximal blending with the snow. |
 
-Description...
+The direction which the accumulation will be focused on. If you're making snow, that should probably be the direction of the sky. If you're making moss, that should probably be the direction of "north" (or south, if you're in the southern hemisphere). This is a normal vector.
 
 ### snowy_snow_init()
 
