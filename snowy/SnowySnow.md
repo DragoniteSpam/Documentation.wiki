@@ -93,6 +93,10 @@ The direction which the accumulation will be focused on. If you're making snow, 
 
 You don't really have to worry about this one.
 
+## Extending the shader
+
+This shader by default only computes the snow effect; it does not do things such as 3D lighting or other fancy effects. If you want to add anything of the sort yourself, there's a comment in the bottom of the fragment shader where you likely would want to do that.
+
 ## Credits
 
  - The chicken walking sprite was created by [@alemunin](https://twitter.com/alemunin)
