@@ -11,11 +11,19 @@ To get started, download the YYMP from the Itch page and import it into GameMake
 
 Snowy Snow was written using **GameMaker Studio 2.3.4.** It relies on some of the language features added in 2.3.0, and won't work in anything older. I haven't tested it on anything other than 2.3.4, but it's pretty simple so it should work.
 
+## Demo program
+
+The demo program should give you a pretty good idea of what this is for.
+
+[[media/demo.png]]
+
 ## API
 
 There's not too much to this one.
 
 I'm going to refer to the texture that you blend onto the objects as "snow," but you can use it for other things. Moss comes to mind; see the demo program.
+
+[[media/moss.png|height=120]]
 
 ### snowy_snow_apply(shader)
 
@@ -38,7 +46,11 @@ Enables the shader, and sets the appropriate shader uniforms. Use in place of `s
 
 If you want to tint the snow with some other color, you can use this function. In addition, the alpha value will determine the maximum blending of the snow texture with its base surface (eg an alpha value of 0.5 will mean that sky-facing faces are only 50% blended with the snow).
 
-Yellow snow, etc etc etc.
+[[media/intensity.png|height=120]]
+
+Yellow snow, etc etc etc, hahaha.
+
+[[media/yellow.png|height=120]]
 
 ### snowy_snow_cutoff(minor_cutoff, [major_cutoff])
 
@@ -50,6 +62,8 @@ Yellow snow, etc etc etc.
 | major_cutoff   | real           | The angle where the snow finishes fading out. Optional; defaults to the same value as `minor_cutoff`. |
 
 The cutoff is the angle after which the snow will disappear. You can also specify major and minor cutoff angles, which will cause the snow to fade smoothly on slopes rather than disappearing all at once. The angles should be in degrees; I recommend values somewhere between 30 and 45.
+
+[[media/snow.png|height=120]]
 
 ### snowy_snow_texture(texture)
 
