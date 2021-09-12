@@ -66,7 +66,7 @@ Returns the number of nodes in a network.
 
 ### Aquila::GetAllNodes()
 
-*Returns: array*
+*Returns: array of AquilaNode*
 
 Returns an array of every node in the network.
 
