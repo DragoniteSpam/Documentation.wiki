@@ -13,7 +13,11 @@ Magpie was written using **GameMaker Studio 2.3.3.** It relies on some of the la
 
 ### Documentation
 
+### Demo
 
+There's a demo program which shows this system in use for navigation between major cities in the United States. Distances between cities are estimates; do not use this as IRL driving directions.
+
+[[media/demo.png]]
 
 ## Credits
 

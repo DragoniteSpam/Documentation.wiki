@@ -81,7 +81,7 @@
 
 </details>
 
-## [[Aquila (A*)|Aquila]]
+## [[Aquila (A* Pathfinding)|Aquila]]
 
 <details><summary><b>Contents</b></summary>
 
