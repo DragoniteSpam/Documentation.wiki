@@ -6,6 +6,7 @@ This is where I'll be putting the documentation for all of the things that I mak
  - [[Luminous Chickens|Chickens]] - 3D lighting shaders for GameMaker
    - [[Cartoon Chickens|ChickenToon]] - 3D toon shaders for GameMaker
  - [[Magpie]] - generic inventory system
+ - [[Aquila]] - A* path navigation
 
 Smaller projects:
 

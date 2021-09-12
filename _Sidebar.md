@@ -81,6 +81,15 @@
 
 </details>
 
+## [[Aquila (A*)|Aquila]]
+
+<details><summary><b>Contents</b></summary>
+
+ - [[Aquila|AquilaMain]]
+ - [[AquilaNode|AquilaNode]]
+
+</details>
+
 ## Other Stuff
 
  - [[Collections]]
