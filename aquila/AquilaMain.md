@@ -22,6 +22,8 @@ Create a pathfinding network. No other initial setup is needed.
 
 Create a node in the network. `data` may be whatever you want - a string, or a GameMaker instance, or a struct, or something else - but in order for this to be useful it should probably be something which is meaningful to the game, such as an instance representing a waypoint on a map. The new [[AquilaNode]] is returned.
 
+Nodes must both be part of the network in order to have operations performed on them; these functions will show an error in the console otherwise.
+
 ### Aquila::RemoveNode(node)
 
 *Returns: N/A*
