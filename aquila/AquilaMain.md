@@ -2,11 +2,15 @@ This is the main class that runs the pathfinding system. This contains all of th
 
 For information about the nodes in the network, see [[AquilaNode]].
 
+## Constructor
+
 ### new Aquila()
 
 *Constructor*
 
 Create a pathfinding network. No other initial setup is needed.
+
+## Methods
 
 ### Aquila::AddNode(data)
 
