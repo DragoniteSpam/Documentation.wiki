@@ -1,6 +1,6 @@
 This is the class which represents a node in the pathfinding network. For information about the network itself, see [[this page|AquilaMain]].
 
-AquliaNodes shouldn't be instantiated directly, but rather created using the [[Aquila::AddNode|AquilaMain#Aquila::AddNode]] method. They are not intended to see much use outside the context of the pathfinding network.
+AquliaNodes shouldn't be instantiated directly, but rather created using the [[Aquila::AddNode|AquilaMain#aquilaaddnodedata]] method. They are not intended to see much use outside the context of the pathfinding network.
 
 ## Properties
 
