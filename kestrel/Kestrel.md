@@ -16,7 +16,7 @@ Kestrel was written using **GameMaker Studio 2.3.7.** It relies on some of the l
 ### Documentation
 
  - [Kestrel API](KestrelAPI)
- - [kestrel Callbacks](KestrelCallbacks)
+ - [Kestrel Callbacks](KestrelCallbacks)
 
 ## Credits
 
