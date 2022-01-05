@@ -92,13 +92,15 @@ If you do invoke this for whatever reason, as with all vertex buffers, remember 
 
 ## Notes about performance
 
-The project comes in both native GML (cross-platform) and DLL (Windows-only) forms. The native GML implementation performs reasonably well. Here are some numbers:
+The project comes in both native GML (cross-platform) and DLL (Windows-only) forms. The native GML implementation performs reasonably well. Here are some numbers (6 octaves):
 
 | Dimensions     | GML VM     | GML YYC     | DLL       |
 | :-             | :-         | :-          | :-        |
 | 64x64          | 40 ms      | 10 ms       | 0.34 ms   |
 | 128x128        | 150 ms     | 150 ms      | 5 ms      |
 | 640x640        | 45,500 ms  | 10,000 ms   | 310 ms    |
+
+More octavse are also more expensive.
 
 (The DLL version is finished before the GML version even gets out of bed.)
 
