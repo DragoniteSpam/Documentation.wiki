@@ -8,7 +8,7 @@ A lower value will result in a darker image.
 
 [[media/screenshot1.png]]
 
-The generation octaves (smoothness) is rather interesting. Generating noise with only one octave results in pure noise. One or two octaves gives you something that looks similar to pure noise, but isn't quite.
+The generation octaves (smoothness) is rather interesting. Generating noise with only one octave results in pure noise. Two or three octaves gives you something that looks similar to pure noise, but isn't quite.
 
 [[media/screenshot3.png]]
 
