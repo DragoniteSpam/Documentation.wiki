@@ -89,3 +89,17 @@ Converts the noise buffer to a sprite. As with all runtime sprites, remember to 
 Converts the noise buffer to a (non-frozen) vertex buffer. This is probably not something you'll be using very often. The vertex format used contains only a 3D position - no normal, color, or texture information is included. I use this for showing off Perlin noise for use in terrain building in the demo program, but if you're planning on using this in an actual game you'll likely need more than that.
 
 If you do invoke this for whatever reason, as with all vertex buffers, remember to delete it when you're finished with it.
+
+## Notes about performance
+
+The project comes in both native GML (cross-platform) and DLL (Windows-only) forms. The native GML implementation performs reasonably well. Here are some numbers:
+
+| Dimensions     | GML VM     | GML YYC     | DLL       |
+| :-             | :-         | :-          | :-        |
+| 64x64          | 40 ms      | 10 ms       | 0.34 ms   |
+| 128x128        | 150 ms     | 150 ms      | 5 ms      |
+| 640x640        | 45,500 ms  | 10,000 ms   | 310 ms    |
+
+(The DLL version is finished before the GML version even gets out of bed.)
+
+For small noise-related tasks the native GML version is perfectly fine, although if you're doing anything exotic you probably want to use the DLL.
