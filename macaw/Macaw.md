@@ -98,7 +98,7 @@ The project comes in both native GML (cross-platform) and DLL (Windows-only) for
 | :-             | :-         | :-          | :-        |
 | 64x64          | 40 ms      | 10 ms       | 0.34 ms   |
 | 128x128        | 700 ms     | 150 ms      | 5 ms      |
-| 640x640        | 45,500 ms  | 10,000 ms   | 310 ms    |
+| 2048x2048      | 45,500 ms  | 10,000 ms   | 310 ms    |
 
 More octavse are also more expensive.
 
