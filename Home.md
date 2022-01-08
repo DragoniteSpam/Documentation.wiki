@@ -13,5 +13,6 @@ Smaller projects:
 
  - [[Collections]] - garbage-collected ds_lists
  - [[File Dropper|FileDropper]] - drag and drop files onto the program window
+ - [[Morse Code|MorseCode]] - convert GameMaker strings to and from Morse code
  - [[Snowy Snow|SnowySnow]] - 3D shader for accumulating snow on the tops of objects
  - [[Sprite Atlas|SpriteAtlas]] - combine sprites into a single image
