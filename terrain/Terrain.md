@@ -23,6 +23,6 @@ Obviously, requirements scale up with the size of your terrain. Editing a 128x12
 
  - [[Overview|TerrainOverview]]
  - [[Deformation|TerrainDeformation]]
- - [[Texturing|TerrainTexture.md]]
+ - [[Texturing|TerrainTexture]]
  - [[Painting]]
- - [[Exporting|TerrainExporting.md]]
+ - [[Exporting|TerrainExporting]]
