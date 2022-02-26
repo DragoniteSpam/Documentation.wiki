@@ -26,3 +26,15 @@ Obviously, requirements scale up with the size of your terrain. Editing a 128x12
  - [[Texturing|TerrainTexture]]
  - [[Painting|TerrainPainting]]
  - [[Exporting|TerrainExporting]]
+
+## Credits
+
+I made this, using GameMaker Studio 2 and a mostly-healthy amount of C++.
+
+Some extra resources also came from:
+
+ - [Scribble](https://github.com/JujuAdams/Scribble/) by Juju Adams
+ - [Carton](https://github.com/JujuAdams/Carton) by Juju Adams
+ - [Juju Adams](https://web.archive.org/web/20210607042001/https://avatars.githubusercontent.com/u/3970480?v=4)
+ - [Xpanda](https://github.com/GameMakerDiscord/Xpanda) by Patrik Kraif
+ - Mountains by sevgenjory from NounProject.com

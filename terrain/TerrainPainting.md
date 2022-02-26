@@ -1,4 +1,4 @@
-Painting vertex colors onto objects doesn't seem as popular now as it was in years past, but it can still be handy to recolor or tint parts of terrain without needing more extra data.
+Painting vertex colors onto objects doesn't seem as popular now as it was in years past, but it can still be handy to recolor or tint parts of terrain without needing more texture data.
 
 [[media/screenshot7.png]]
 
