@@ -27,6 +27,10 @@ Obviously, requirements scale up with the size of your terrain. Editing a 128x12
  - [[Painting|TerrainPainting]]
  - [[Exporting|TerrainExporting]]
 
+## Video Tutorials
+
+I should probably make a few of those at some point, seeing as that's kinda my whole thing now apparently.
+
 ## Credits
 
 I made this, using GameMaker Studio 2 and a mostly-healthy amount of C++.
