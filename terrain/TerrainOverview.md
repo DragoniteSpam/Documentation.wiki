@@ -25,7 +25,7 @@ Save your work, in the ~~un~~likely event that you might want to come back to it
 
 ### Export Terrain
 
-There are quite a few export options, detailed [[here|Exporting]].
+There are quite a few export options, detailed [[here|TerrainExporting]].
 
 ### Export Heightmap
 
