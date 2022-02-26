@@ -31,3 +31,6 @@ The size of the tiles in the terrain texture. Small tiles that function as color
 ### Brushes and Brush Radius
 
 As with the deformation mode, you can increase or decrease the radius of the brush used for painting terrain. In this case, pixels in a brush with more than 50% gray will apply the texture to the terrain beneath them, while pixels less than 50% gray will not. There is currently no support for multiple textures or blended on a terrain, but I'd like to add that at some point in the future.
+
+| [[Deformation|TerrainDeformation]] | [[Terrain]] | [[Painting|TerrainPainting]] |
+| :- | :-: | -: |

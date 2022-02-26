@@ -50,3 +50,6 @@ Increase or decrease the radius of the deformation brush. A larger brush will ha
 You can select a brush shape to use. See also the [[Brushes|TerrainOverview#Brushes]] manager.
 
 Pro tip: Juju Adams' avatar is unironically a good brush to use to add wrinkles to your terrain. The jokes practically write themselves.
+
+| [[Overview|TerrainOverview]] | [[Terrain]] | [[Texture|TerrainTexture]] |
+| :- | :-: | -: |
