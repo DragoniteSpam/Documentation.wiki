@@ -21,6 +21,3 @@ Does the opposite of Export Canvas.
 ### Brush Stuff
 
 Look I'm writing this documentation at three in the morning and I really don't think I need to put down this information here for the third or fourth time.
-
-| [[Texture|TerrainTexture]] | [[Terrain]] | [[Exporting|TerrainExporting]] |
-| :- | :-: | -: |

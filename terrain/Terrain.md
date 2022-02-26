@@ -42,6 +42,3 @@ Some extra resources also came from:
  - [Juju Adams](https://web.archive.org/web/20210607042001/https://avatars.githubusercontent.com/u/3970480?v=4)
  - [Xpanda](https://github.com/GameMakerDiscord/Xpanda) by Patrik Kraif
  - Mountains by sevgenjory from NounProject.com
-
-| Previous | [[Terrain]] | [[Overview|TerrainOverview]] |
-| :- | :-: | -: |

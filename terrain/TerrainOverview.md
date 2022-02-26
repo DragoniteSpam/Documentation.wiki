@@ -78,6 +78,3 @@ Look I just think these are cool okay?
 | Dublin International Airports | This was the first place I found that was approximately 10 km² okay |
 | Skyrims | Oblivion has a larger total area but Skyrim feels bigger because it's so much more mountainous |
 | System Info | This is mostly just here because I can, but if you're experiencing trouble I guess you can write this down and send it to me or something |
-
-| Previous | [[Terrain]] | [[Deformation|TerrainDeformation]] |
-| :- | :-: | -: |

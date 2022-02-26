@@ -41,6 +41,3 @@ There are also what I like to call "nonstandard attributes" that you can use. Th
 | Small Texcoord | The texture coordinate for each vertex (2 x uint8 with two empty bytes at the end). Interpret this as a color attribute in your shader. Each value will have a range of 0 through 1, which is what you usually want, but you will lose some precision. For terrains with a small number of textures, this should usually be fine. |
 | Small Normal plus Palette | Same as Small Normal, but instead of an empty byte at the end (taking up the alpha channel of a color) it's the horizontal component of Small Texcoord. If you treat your terrain texture as a color palette that only uses the X axis of the image, you may find this useful. |
 | Small Barycentric | You can probably guess what this is for, but I'll be honest, I totally forgot to implement it and I don't foresee many people using it so I don't know if I'm going to. |
-
-| [[Painting|TerrainPainting]] | [[Terrain]] | Next |
-| :- | :-: | -: |
