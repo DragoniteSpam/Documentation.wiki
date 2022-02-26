@@ -2,7 +2,7 @@ I have a weird obsession with making terrain editors. I finally documented this 
 
 ## Program Information
 
-[[media/screenshot0.png]]
+[[media/screenshot3.png]]
 
 ### Links
 
