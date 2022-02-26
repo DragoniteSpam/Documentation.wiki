@@ -21,6 +21,7 @@ Obviously, requirements scale up with the size of your terrain. Editing a 128x12
 
 ## Stuff it can do (calling them "features" feels wrong)
 
+ - [[Overview|TerrainOverview]]
  - [[Deformation]]
  - [[Texturing]]
  - [[Painting]]
