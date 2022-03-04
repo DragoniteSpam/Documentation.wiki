@@ -29,11 +29,16 @@ Obviously, requirements scale up with the size of your terrain. Editing a 128x12
 
 ## Video Tutorials
 
-I should probably make a few of those at some point, seeing as that's kinda my whole thing now apparently.
+[![YouTube](https://i.ytimg.com/vi/Ksz7MDz7Rcs/hqdefault.jpg)](https://youtu.be/Ksz7MDz7Rcs)
+
+I may make more on some of the specific things you might do with it in the future.
 
 ## Credits
 
 I made this, using GameMaker Studio 2 and a mostly-healthy amount of C++.
+
+ - [GML frontend](https://github.com/DragoniteSpam/DDDEditorGMS2)
+ - [C++ extensions](https://github.com/DragoniteSpam/drago.dll)
 
 Some extra resources also came from:
 
