@@ -90,7 +90,7 @@
 
 </details>
 
-## [[Terrain Editor|Terrain]]
+## [[TerrainOps]]
 
 <details><summary><b>Contents</b></summary>
 
