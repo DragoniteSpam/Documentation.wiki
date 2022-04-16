@@ -105,6 +105,7 @@
 ## Other Stuff
 
  - [[Collections]]
+ - [[Easings]]
  - [[File Dropper|FileDropper]]
  - [[Macaw]]
  - [[Morse Code|MorseCode]]

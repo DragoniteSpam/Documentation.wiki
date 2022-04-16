@@ -13,6 +13,7 @@ This is where I'll be putting the documentation for all of the things that I mak
 Smaller projects:
 
  - [[Collections]] - garbage-collected ds_lists
+ - [[Easings]] - easing curves in GameMaker (an interface for Animation Curves)
  - [[File Dropper|FileDropper]] - drag and drop files onto the program window
  - [[Morse Code|MorseCode]] - convert GameMaker strings to and from Morse code
  - [[Snowy Snow|SnowySnow]] - 3D shader for accumulating snow on the tops of objects
