@@ -8,6 +8,7 @@ This is where I'll be putting the documentation for all of the things that I mak
    - [[Cartoon Chickens|ChickenToon]] - 3D toon shaders for GameMaker
  - [[Macaw]] - Perlin noise generation
  - [[Magpie]] - generic inventory system
+ - [[Penguin]] - 3D model converter
  - [[TerrainOps]] - a (by this point) fairly sizable 3D terrain editor for GameMaker
 
 Smaller projects:
