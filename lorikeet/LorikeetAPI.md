@@ -1,0 +1,1 @@
+The Lorikeet system is about as simple as it gets, with only one function that you generally need to call directly.

@@ -1,0 +1,1 @@
+Creating the indexed color sprites that Lorikeet uses can be a bit of additional work, so I've written a little tool that you can use to extract/manage palette information from sprites.

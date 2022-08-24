@@ -4,6 +4,7 @@ This is where I'll be putting the documentation for all of the things that I mak
 
  - [[Aquila]] - A* path navigation
  - [[Emu]] - a Windows Forms UI mimic
+ - [[Lorikeet]] - indexed color palette swapping in GameMaker
  - [[Luminous Chickens|Chickens]] - 3D lighting shaders for GameMaker
    - [[Cartoon Chickens|ChickenToon]] - 3D toon shaders for GameMaker
  - [[Macaw]] - Perlin noise generation

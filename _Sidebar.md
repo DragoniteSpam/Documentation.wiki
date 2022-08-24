@@ -54,6 +54,11 @@
 
 </details>
 
+## [[Lorikeet]]
+
+ - [[API|LorikeetAPI]]
+ - [[Editor|LorikeetEditor]]
+
 ## [[Luminous Chickens|Chickens]]
 
 <details><summary><b>Contents</b></summary>
