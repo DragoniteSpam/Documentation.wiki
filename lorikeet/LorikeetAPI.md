@@ -39,4 +39,20 @@ Resets the shader and returns to normal drawing. This function is identical to `
 
 # Performance
 
+The Lorikeet shader itself is extremely fast, and only adds a small amount of code to the default shader. **However,** setting shader uniforms, and particular palette samplers, via `lorikeet_set()` counts as a batch break in the same way that functions such as `gpu_set_blendmode()` and `matrix_set()` do, and **calling the function with every sprite you draw will incur a heavy penalty on the CPU side.* `lorikeet_set()` should therefore be treated as any other batch breaking function, which means that code such as this:
+
+    lorikeet_set(spr_palette_tree);
+    with (obj_tree) {
+        draw_sprite(spr_idx_tree, 0, self.x, self.y);
+    }
+    lorikeet_reset();
+
+is potentially vastly more performant than this:
+
+    with (obj_tree) {
+        lorikeet_set(spr_palette_tree);
+        draw_sprite(spr_idx_tree, 0, self.x, self.y);
+        lorikeet_reset();
+    }
+
 # Extending the shader(s)
