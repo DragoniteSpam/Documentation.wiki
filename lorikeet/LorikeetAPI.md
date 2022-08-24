@@ -47,7 +47,7 @@ The Lorikeet shader itself is extremely fast, and only adds a small amount of co
     }
     lorikeet_reset();
 
-is potentially vastly more performant than this:
+is vastly more performant than this:
 
     with (obj_tree) {
         lorikeet_set(spr_palette_tree);
@@ -55,4 +55,24 @@ is potentially vastly more performant than this:
         lorikeet_reset();
     }
 
+due to the way that GameMaker batches and draws things.
+
 # Extending the shader(s)
+
+Lorikeet's palette swapping shader code can easily be added to other shaders of your own, assuming you have basic knowledge of how shaders work.
+
+Inside the fragment shader part of `shd_lorikeet` you'll notice a code region labeled `Copy everything in this region if you want to bring it into another shader`. As you can probably guess, you want to copy everything in that region into your new shader if you want to be able to use it elsewhere. Ideally it should go to the top of the shader file, because the shader compiler requires functions to be declared before they can be used elsewhere in the code.
+
+Once you've added the 20 or so lines to your shader, you can call the `GetLorikeetColor` function on a color value obtained from the texture of the indexed color sprite to get the corresponding color in the palette.
+
+    gl_FragColor = GetLorikeetColor(texture2D(gm_BaseTexture, v_vTexcoord));
+
+This should *only* be done on a color obtained directly from a sampler. Using another color will likely give you a nonsense value which may only be what you're looking for by sheer coincidence, and will most likely look utterly ridiculous. The following is not correct:
+
+    gl_FragColor = GetLorikeetColor(v_vColour * texture2D(gm_BaseTexture, v_vTexcoord));
+
+Instead you want to do this:
+
+    gl_FragColor = v_vColour * GetLorikeetColor(texture2D(gm_BaseTexture, v_vTexcoord));
+
+You can see several examples of this in use in the [demo project](https://github.com/DragoniteSpam/LorikeetPaletteSwapper), including the water shader and snidr's 3D particle shader.
