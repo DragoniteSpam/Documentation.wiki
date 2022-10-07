@@ -1,5 +1,7 @@
 This is the function that you would use to load a collection of vertex buffers from Penguin.
 
+This is still a work in progress and will (probably) be updated as time goes on.
+
 ## penguin_load(filename, vertex_format)
 
 *Returns: struct of \<[Penguin](PenguinClass)\>*
