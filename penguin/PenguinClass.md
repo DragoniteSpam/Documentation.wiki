@@ -10,7 +10,7 @@ The name of the vertex buffer, as saved from the editor.
 
 ### submeshes
 
-*Type: array of \<[PenguinSubmesh]\>*
+*Type: array of \<[[PenguinSubmesh]]\>*
 
 An array of submeshes (eg separate vertex buffers created for different materials in an OBJ). Can be accessed individually or drawn all at once with the `Render()` method.
 
