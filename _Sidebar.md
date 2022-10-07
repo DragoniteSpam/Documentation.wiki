@@ -100,6 +100,9 @@
 <details><summary><b>Contents</b></summary>
 
  - [[Penguin]]
+ - [[PenguinImportScripts]]
+ - [[PenguinClass]]
+ - [[PenguinSubmesh]]
 
 </details>
 
