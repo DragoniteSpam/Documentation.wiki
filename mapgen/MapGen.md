@@ -2,6 +2,8 @@ Making pictures of maps is great, but sometimes you need a way to mark out impor
 
 MapGen can be useful for this.
 
+[You can find the program on Itch](https://dragonite.itch.io/mapgen).
+
 [[media/logo.png]]
 
 *Maybe a little too much.*
