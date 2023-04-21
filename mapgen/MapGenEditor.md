@@ -40,7 +40,7 @@ The **Node Placement** editing mode is for placing locations. You can connect tw
 
 [[media/editor-navmesh.png]]
 
-You can't place locations themselves in Navmesh mode, but you can click on locations to join them into a triangle. In order to connect three locations as a triangle, each must have a connection to the other two. This should not come as a surprise. Once formed, you can click on a triangle to select it. The Delete key will delete a triangle. The Escape key will deselect the currently selected triangle, or cancel one that's in progress.
+You can't place locations themselves in Navmesh mode, but you can click on locations to join them into a triangle. In order to connect three locations as a triangle, each must have a connection to the other two. This should not come as a surprise. Once formed, you can click on a triangle to select it. The Delete key will delete a triangle. The Escape key will deselect the currently selected triangle, or cancel one that's in progress. Control-clicking in the middle of an existing triangle will subdivide it by creating a new location.
 
 Left-click on a the map to place Juju on it. Left click again to have him navigate, following the navmesh. There must be a continuous path along a triangle in order for a path to be found (ie there has to exist a route from the source to the destination where each triangle shares at least one vertex with the next triangle). The time it takes to build the navmesh and the time it takes to plot the route will be shown on the bottom of the map.
 
