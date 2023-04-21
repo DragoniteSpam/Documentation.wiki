@@ -1,79 +1,64 @@
-Creating the indexed color sprites that Lorikeet uses can be a bit of additional work, so I've written a little tool that you can use to extract/manage palette information from sprites.
+Basic use of the editor involves importing an image and then overlaying information on it.
+
+Click the Import Image button to bring in a map image.
 
 [[media/editor.png]]
 
-The editor's interface is fairly straightforward (or at least I think it is).
+The Save and Load buttons do exactly what you think they do. You can save either a text-based (json) or binary file. Only json saves can be loaded back into the editor later.
+
+Additionally, the editor's state will be autosaved whenever you close the program.
 
 ## Basics
 
-[[media/fileio.png]]
+[[media/editor-with-nodes.png]]
 
-You can load a sprite by clicking the Load Sprite button, or dragging an image file from Windows Explorer into the editor. This will automatically extract a color palette and generate an indexed version of the sprite. You can also load an existing color palette file separately from the original sprite.
+You can pan around the map by clicking and dragging the mouse wheel, and you can zoom in and out by scrolling. Hitting Enter resets the view.
 
-When you're finished doing any or all modifications to the color palette of the sprite, you can save the indexed sprite and its color palette. Long-standing GameMaker tradition dictates that people save sprites with the prefix `spr_`; to keep things straight I usually save indexed sprites with the prefix `idx_` and palettes with the prefix `pal_` but you can obviously use whatever names you'd like.
+Click on the map to add locations. It's usually a good idea to give them a name.
 
-A maximum of 256 colors can be loaded into a single color palette. If an image contains more colors beyond this, their color information will be lost. It's technically possible to load more, but I'm not planning on it because people who use color in this way tend not to have that many anyway. In the future I might look into quantizing/dithering excess colors to enable a more pixel-arty look.
+By default locations will be locked so that you don't accidentally click and drag them around. If you do want to adjust the position of a location, you can unlock it with F2 or by unchecking the box. The Delete key will delete a location.
 
-The "extract full palettes" checkbox will force the editor to load palettes of 256 colors, even if you don't need that many (unused colors will be ignored regardless). Most of the time you probably won't need to touch this.
+[[media/editor-more.png]]
 
-The Display Type allows you to view the original sprite, the indexed version of the sprite (grayscale), or the sprite with the color palette applied. This is normally the part that you care about.
+The "more" button will bring up a little dialog box where you can enter some metadata, such as a location description or a category. This is for your use and not something the editor has any strong opinions about.
 
-[[media/palettepalette.png]]
+[[media/editor-options.png]]
 
-You can have more than one set of palette data in a single image file, with different palettes stored as horizontal rows. You can use this to store different "skins" for the same image in one file, or to create animations of sorts by allowing the cycling between different palette frames.
+Some editor settings. I'll describe the ones related to exporting at the bottom. The others are just for visuals. You can also find some of the credits here.
 
-You can select a row by clicking on it, or navigate through them with the play controls below.
+Enabling location labels and zooming all the way out can be somewhat unintentionally funny.
 
-The `Auto` button will bring up the automation tools, described below.
+[[media/editor-oh-no.png]]
 
-## Display
+## Editing
 
-[[media/display.png]]
+Connecting locations in interesting ways is kind of the main point of the tool.
 
-The big thing in the middle of the editor is the **sprite display.** You can pan and zoom with the mouse wheel, and mousing over different colors of the sprite will highlight them in the palette to the right so that you can see which palette indices correspond to which parts of the sprite.
+The **Node Placement** editing mode is for placing locations. You can connect two locations by selecting one and control-clicking on another. You can disconnect two connected locations by doing the same.
 
-Zooming in on the display will zoom in on the mouse cursor. The Enter key will reset the view.
+**Navmesh** editing mode is for dealing with [navmeshes](https://en.wikipedia.org/wiki/Navigation_mesh). Navmeshes are handy things for pathfinding across a triangular surface. [TheSnidr has a very helpful GameMaker extension for this](https://marketplace.yoyogames.com/assets/8245/snidrs-navigation-mesh).
 
-There are currently three different tooltip modes for the sprite display, selectable with the icons in the upper-right of the editor. These should be familiar to anyone who's ever used Microsoft Paint:
+[[media/editor-navmesh.png]]
 
- - Selection mode will select the palette index under your cursor when you click
- - Eyedropper mode will copy the color of whatever's under your cursor when you click
- - Paint bucket mode will apply the color to the appropriate regions of the sprite when you click
+You can't place locations themselves in Navmesh mode, but you can click on locations to join them into a triangle. In order to connect three locations as a triangle, each must have a connection to the other two. This should not come as a surprise. Once formed, you can click on a triangle to select it. The Delete key will delete a triangle. The Escape key will deselect the currently selected triangle, or cancel one that's in progress.
 
-In the bottom-left of the sprite display is a colored rectangle with a paint bucket; you can click on this to bring up a color picker, which will be the color applied when you use the corresponding tool.
+Left-click on a the map to place Juju on it. Left click again to have him navigate, following the navmesh. There must be a continuous path along a triangle in order for a path to be found (ie there has to exist a route from the source to the destination where each triangle shares at least one vertex with the next triangle). The time it takes to build the navmesh and the time it takes to plot the route will be shown on the bottom of the map.
 
-Note that the paint bucket is ***not*** a flood fill. When used, it will apply the selected color to *all pixels in the sprite with the same palette index as the one under the cursor.* Adjacent pixels that have the same color will not be filled if they point to different indices in the palette, and pixels will be filled if they have the same index even if they are not connected.
+**Aquila** mode is similar to the Navmesh navigation feature, in that it will let you plot a route from one location to another. There isn't anything you can edit here, but you can click on nodes to have the freedom birb find the path. My [A* pathfinding extension for GameMaker can be found here](https://dragonite.itch.io/aquila).
 
-## Palette
+Unlike with navmeshes, there are no constraints on the path other than that one has to exist. Connections will have costs based on their physical lengths, and the algorithm will seek out the shortest path from beginning to end. In the future I might add the ability for users to set their own edge costs.
 
-[[media/palette.png]]
+[[media/editor-aquila.png]]
 
-In the upper-right of the editor are buttons for the aforementioned selection modes. Most of the right side of the editor is filled by the actual color palette.
+## Exporting
 
-The selection modes do the same thing when clicked on the palette swatches as they do in the sprite display. You can select palette indices and see the corresponding pixels denoted in the sprite display; clicking a selected swatch will bring up the color picker to be edited directly. The eyedropper and paint bucket will copy and paste a color.
+You can save either a text-based (json) or binary file. Only json saves can be loaded back into the editor later. There are a few different export settings which you can use to change what information is actually saved.
 
-## Color operations
+See [[MapGenAPI]] for what you can use these files for.
 
-[[media/operations.png]]
-
-In the bottom-right of the editor, we have a few color operations. These operations are applied to the palette row as a whole, rather than to individual pixels.
-
-**Shift Left** and **Shift Right** are admittedly not very useful, as they will rotate the color palette one index to the left or right, respectively. I'm not a real pixel artist but I can't think of many actual uses for this.
-
-**Hue/Sat/Value** will bring up a dialog to edit the HSV properties of the palette. Raising the Value beyond 100% will also fade the color to white, in imitation of the related Hue/Saturation/Lightness color model.
-
-**Color Channels** will bring up a dialog to edit the red/green/blue values of each color in the palette.
-
-More operations might come later, if I get bored enough or someone asks for them.
-
-## Automation
-
-[[media/automation.png]]
-
-*https://xkcd.com/1319/*
-
-The **Automation** dialog will bring up a little bit of UI that lets you define preset steps to apply to multiple palettes at once. You can define multiple palettes to be created ("indices"), as well as a set of automation operations. The available operations are the same as the ones described above. If you have multiple operations defined for a particular index, they will be executed in order from top to bottom.
-
-The provided example is the day/night cycle color grading. It creates 24 palettes, one for each hour of the day, and automatically adjusts the red and green color levels for the nighttime hours. This is how (most of) the day/night tones in the demo were generated.
-
-Automations can be applied if your palette image only contains one palette, which it will use as a base. They can also be applied to multiple files at once by dragging the source sprites into the automation dialog box. It will prompt you for a location to save the output images. Indexed sprites will be saved with the prefix `idx_`. and palette sprites will be saved with the prefix `pal_`.
+ - **Export relative coordinates:** by default locations on the map will have their coordinates saved exactly. Checking this will instead cause coordinates to be saved relative to the size of the map, where (0, 0) is the upper left and (1, 1) is the lower right. Locations which are beyond the map image will sill fall outside that range. This can be useful if the size of the map image in the editor is not the size of the corresponding map in the game, or if the game might feature maps of multiple sizes.
+ - **Export names:** disabling this will prevent location names from being written to the file. Usually you want that information, but if the names each location aren't important (eg you only care about the pathfinding data), this can be used to make the output file size slightly smaller and speed up loading it into the game.
+ - **Export summaries:** disabling this will prevent location summaries from being written to the file.
+ - **Export categories:** disabling this will prevent location categories from being written to the file.
+ - **Export locations:** disabling this will prevent all location information from being written to the file. If you only need the navmesh data, disabling this entirely can shrink the file size and speed up loading it into the game by quite a bit. *This only applies to exporting a binary file.*
+ - **Export navmesh:** disabling this will prevent all navmesh information from being written to the file.
