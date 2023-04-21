@@ -86,6 +86,15 @@
 
 </details>
 
+## [[MapGen]]
+
+<details><summary><b>Contents</b></summary>
+
+ - [[API|MapGenAPI]]
+ - [[Editor|MapGenEditor]]
+
+</details>
+
 ## [[Aquila (A* Pathfinding)|Aquila]]
 
 <details><summary><b>Contents</b></summary>
