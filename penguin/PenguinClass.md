@@ -2,31 +2,35 @@ A class that will contain loaded [[Penguin]] vertex buffers.
 
 ## Properties
 
-### name
+### `name`
 
 *Type: string*
 
 The name of the vertex buffer, as saved from the editor.
 
-### submeshes
+### `submeshes`
 
 *Type: array of \<[[PenguinSubmesh]]\>*
 
 An array of submeshes (eg separate vertex buffers created for different materials in an OBJ). Can be accessed individually or drawn all at once with the `Render()` method.
 
-### physical_bounds
+### `physical_bounds`
 
 *Type: struct of { xmin, ymin, zmin, xmx, ymax, zmax }*
 
 A struct containing the minimum and maximum points of a bounding box containing the model. Occasionally useful.
 
+### `collision_shapes`
+
+An array of [[PenguinCollisionShape]] structs. Useful for basic collisions.
+
 ## Methods
 
-### Penguin::Clear()
+### `Penguin::Clear()`
 
 Clears the Penguin object's submeshes and deletes their vertex buffers.
 
-### Penguin::Render()
+### `Penguin::Render()`
 
 Submits every vertex buffer contained in the Penguin object. If a sprite of the same name as the assigned diffuse texture in the editor exists in the project, it will be used. The [Separate Texture Page](https://manual.yoyogames.com/Settings/Texture_Information/Texture_Pages.htm#:~:text=image%20illustrates%20this%3A-,Separate%20Texture%20Page,-Underneath%20those%20settings) option should be used for all of these sprites.
 
