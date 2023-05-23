@@ -9,6 +9,7 @@ Some information on loading vertex buffer collections:
  - [Penguin Import Scripts](PenguinImportScripts)
  - [Penguin Class](PenguinClass)
  - [Penguin Submesh](PenguinSubmesh)
+ - [Penguin Collision Shapes](PenguinCollisionShape)
 
 ## Relevant Links
 
