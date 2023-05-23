@@ -22,7 +22,9 @@ A struct containing the minimum and maximum points of a bounding box containing 
 
 ### `collision_shapes`
 
-An array of [[PenguinCollisionShape]] structs. Useful for basic collisions.
+*Type: array of \<[[PenguinCollisionShape]]\>*
+
+An array of collision shape structs. Useful for basic collision detection. **These contain only geometry data and will not do collision detection for you.**
 
 ## Methods
 
