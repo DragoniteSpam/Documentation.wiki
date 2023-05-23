@@ -112,6 +112,7 @@
  - [[PenguinImportScripts]]
  - [[PenguinClass]]
  - [[PenguinSubmesh]]
+ - [[PenguinCollisionShape]]
 
 </details>
 
