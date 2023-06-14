@@ -1,6 +1,6 @@
 I had to really reach for this bird pun.
 
-[![Get it on itch.io](media/picture.png|height=120)](https://dragonite.itch.io/graphing-calculator)
+[![Get it on itch.io](media/picture.png)](https://dragonite.itch.io/graphing-calculator)
 
 GraphGMowL works by creating a wrapper class around the equation(s) that you want to graph. These create a surface and draw the graph onto it, which you can then do whatever you want with.
 
