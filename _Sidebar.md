@@ -133,6 +133,7 @@
  - [[Collections]]
  - [[Easings]]
  - [[File Dropper|FileDropper]]
+ - [[Graph.GMowL]]
  - [[Macaw]]
  - [[Morse Code|MorseCode]]
  - [[Snowy Snow|SnowySnow]]
