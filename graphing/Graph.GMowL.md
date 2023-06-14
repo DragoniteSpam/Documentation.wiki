@@ -211,3 +211,12 @@ Sets the functions that the graph will be drawn with. Forces a redraw.
 | step           | real           | The interval to sample from on the graph; defaults to the current step size |
 
 Changes the range and step size of the graph. Forces a redraw.
+
+# Comments about math
+
+If you remember high school algebra, you might remember some situations where these equations stop working as intended.
+
+ - If a NaN or undefined shows up as the result of one of the functions, it won't be drawn. This means that functions that are undefined over certain ranges such as `sqrt(x)` when `x < 0` or `logn(x, n)` when `x <= 0` will be fine.
+ - Infinities are also generally fine, but due to the fact that the points on the graph are sampled at discrete intervals you can start to have problems if discontinuities show up. At moderate levels of zoom the `tan(x)` function is drawn correctly, but if you zoom out you'll start to notice the discontinuous sections behaving badly. The same can also be true for piecewise functions with discontinuous sections, or non-discontinuous functions that appear to have infinite slopes at certain levels of zoom.
+
+By a weird twist of fate, the day after I wrote the majority of this code I found some GML someone had written to [solve differentiable functions using Newton's method](https://github.com/adam-rumpf/game-maker-scripts/blob/master/scripts/_root_newton/_root_newton.gml) in GML. Anyway, Graph.GMowL will not solve equations for you, sorry.
