@@ -22,4 +22,4 @@ Smaller projects:
  - [[Morse Code|MorseCode]] - convert GameMaker strings to and from Morse code
  - [[Snowy Snow|SnowySnow]] - 3D shader for accumulating snow on the tops of objects
  - [[Sprite Atlas|SpriteAtlas]] - combine sprites into a single image
- - [[Vectors]] - because you're not a real GameMaker library-maker until you've reinvented the Vector class for the quadrillionth time
+ - [[Vectors|Vector]] - because you're not a real GameMaker library-maker until you've reinvented the Vector class for the quadrillionth time

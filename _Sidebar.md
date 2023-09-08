@@ -138,4 +138,4 @@
  - [[Morse Code|MorseCode]]
  - [[Snowy Snow|SnowySnow]]
  - [[Sprite Atlas|SpriteAtlas]]
- - [[Vectors]]
+ - [[Vectors|Vector]]
