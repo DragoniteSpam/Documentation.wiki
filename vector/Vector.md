@@ -102,7 +102,7 @@ Calculates the dot product between the calling Vector and the input Vector. This
 
 Often, you see this used as a measure of how similar two Vectors are to each other. Two Vectors with a magnitude of 1 will have a dot product of 1 if they're pointing in the same direction, 0 if they're perpendicular to each other, and -1 if they're pointing in opposite directions.
 
-This is otherwise known as the cosine of the [Angle](#::Anglevec) between two Vectors.
+This is otherwise known as the cosine of the [Angle](#Anglevec) between two Vectors.
 
 ### ::Cross(vec3)
 
@@ -207,4 +207,4 @@ This is incredibly useful for linear motion in games if you want to make sure so
 
 *Returns: real*
 
-Returns the angle between two Vectors. This is the inverse cosine of the [dot product](#::Dotvec) of two Vectors, ignoring their magnitudes.
+Returns the angle between two Vectors. This is the inverse cosine of the [dot product](#Dotvec) of two Vectors, ignoring their magnitudes.
