@@ -107,6 +107,8 @@ Meshes on their own can't have any transform information. Most of the time you'l
 
 **Transformed Models** are Meshes with a position offset or a rotation in space. They can be constructed by either wrapping an existing Mesh, or with an array of triangles that a new Mesh will be created from. The contents of a Mesh will not be modified, and you can use one Mesh with as many Transformed Models as you want.
 
+Only Translation and Rotation can be applied to a Transformed Model. Uniform scale is possible, but I'm lazy. Non-uniform scale is rather difficult.
+
 **If you construct a Transformed Model with an array of Triangles instead of a Mesh, a new Mesh will be created from scratch. This is fairly slow so you should only do this if each Transformed Model's mesh is unique.**
 
 #### `new ColLine(start, end)`
@@ -137,3 +139,169 @@ While a sphere is defined by a radius around a single point, a **Capsule** is de
 | direction      | Vector3        | The direction of the ray |
 
 **Rays** are a type of line which extend infinitely in one direction. These aren't intended to be used directly in a collision world, but rather as a utility for things like bullet hitscan, ball trajectories, screen picking with the mouse, or other such operations. See the section on [[Raycasting|CollisionWorld]].
+
+## Common Methods
+
+All shapes share a few common methods. Most of the time you won't need to call these directly.
+
+#### `::Set(...)`
+
+*Returns: N/A*
+
+Resets the properties of the shape. For each shape, the arguments to this method are identical to the constructors. **It's important to call this method instead of setting a shape's properties directly since most of them have a few values cached to speed up collision detection computations, which are recalculated when you call this method.**
+
+#### `::CheckPoint(point)`
+#### `::CheckSphere(sphere)`
+#### `::CheckAABB(aabb)`
+#### `::CheckOBB(obb)`
+#### `::CheckPlane(plane)`
+#### `::CheckTriangle(triangle)`
+#### `::CheckMesh(mesh)`
+#### `::CheckTransformedModel(model)`
+#### `::CheckLine(line)`
+#### `::CheckCapsule(capsule)`
+
+*Returns: boolean*
+
+Check one shape against another shape. Returns whether or not an overlap was detected.
+
+It's mathematically possible to find an intersection between two Lines (you probably did it in school at least once), but `Line::CheckLine()` will always return false because nobody's ever going to use this on purpose and I'm lazy.
+
+It's mathematically possible to calculate if some combination of Meshes and Transformed Models are intersecting, but I can't in good conscience allow anyone to do that so those methods will also always return false.
+
+#### `::CheckRay(ray, hit_info*)`
+
+*Returns: boolean*
+
+Raycast into the shape. If a hit is detected and a RaycastHitInformation struct is supplied as an argument, information about the raycast hit will be written to the struct. Raycasts against Lines and other Rays will always return false. See [[Raycasting|CollisionWorld]] for more information.
+
+#### `::CheckObject(object)`
+
+*Returns: boolean*
+
+Check a generic Collision Object against the shape. The object can represent any other collision shape. See the page about [[Collision Worlds|CollisionWorld]] for more information.
+
+#### `::DisplaceSphere(sphere)`
+
+*Returns: Vector3*
+
+If a collision with a sphere is detected, attempt to calculate the nearest location where it can be displaced to that will end the collision.
+
+Planes will always displace the sphere in front of them, even if the original position of the sphere is behind them.
+
+Undefined will be returned if:
+
+ - No collision is detected
+ - There are multiple equally valid locations where the sphere could be displaced to (eg the sphere is in the exact center of another shape)
+
+#### `::GetMin()`
+
+*Returns: Vector3*
+
+Returns the minimum extent of a shape in 3D space. For Transformed Models, this will return the minimum extent of the bounding box, which may not necessarily correspond to any actual geometry. For Planes this is undefined, as Planes are infinite. For Rays this is undefined because I said so.
+
+#### `::GetMax()`
+
+*Returns: Vector3*
+
+Returns the maximum extent of a shape in 3D space. The above constraints apply.
+
+## Other Methods
+
+Some shapes have a few methods unique to them.
+
+#### `ColPoint::CheckFrustum(frustum)`
+#### `ColSphere::CheckFrustum(frustum)`
+#### `ColAABB::CheckFrustum(frustum)`
+
+*Returns: `EFrustumResults` constant*
+
+Checks if a Point, Sphere, or AABB is contained within a Frustum. For purposes of speed AABBs are not checked precisely, but rather with their bounding sphere. See [[Frustum Culling|CollisionEtc]] for more information.
+
+#### `ColSphere::NearestPoint(vec3)`
+#### `ColAABB::NearestPoint(vec3)`
+#### `ColOBB::NearestPoint(vec3)`
+#### `ColPlane::NearestPoint(vec3)`
+#### `ColTriangle::NearestPoint(vec3)`
+#### `ColLine::NearestPoint(vec3)`
+#### `ColRay::NearestPoint(vec3)`
+
+*Returns: Vector3*
+
+Finds the nearest point on (or inside) the shape to the input Vector3.
+
+#### `ColAABB::GetInterval(axis)`
+#### `ColOBB::GetInterval(axis)`
+#### `ColTriangle::GetInterval(axis)`
+
+*Returns: { min, max }*
+
+Several of the collision detection algorithms make use of the [Separated Axis Theorum](https://www.reddit.com/r/gamedev/comments/49dqyp/what_is_the_separating_axis_theorem/), which essentially boils down to asking "if you hold these two shapes next to a light bulb, from any angle, can you see light between them?" The `GetInterval()` methods are used to finding how far an AABB, OBB, or Triangle extends on any arbitrary axis, which you can then use to test for overlap on.
+
+#### `ColAABB::GetVertices()`
+#### `ColOBB::GetVertices()`
+
+*Returns: array<Vector3>*
+
+Return an array of eight Vector3s, each corresponding to one of the corners of the AABB or OBB.
+
+#### `ColAABB::GetEdges()`
+#### `ColOBB::GetEdges()`
+
+*Returns: array<ColLine>*
+
+Return an array of twelve ColLines, each corresponding to one of the edges of the AABB or OBB.
+
+#### `ColPlane::PlaneEquation(vec3)`
+
+*Returns: real*
+
+Effectively the Dot Product for a Vector3 against a Plane. A point in front of the Plane will return some positive number, a point behind the Plane will return some negative number, and a point lying exactly on the Plane will return exactly zero.
+
+#### `ColPlane::Normalize()`
+
+*Returns: ColPlane*
+
+Return a new plane by dividing the distance from the origin by the magnitude of the surface normal (and normalizing the surface normal). Used by the frustum culling system and probably not something you care much about otherwise.
+
+#### `ColTriangle::GetNormal()`
+
+*Returns: Vector3*
+
+Returns the surface normal of the triangle.
+
+#### `ColTriangle::GetPlane()`
+
+*Returns: ColPlane*
+
+Returns the ColPlane that all three vertices lie on.
+
+#### `ColTriangle::Barycentric(vec3)`
+
+*Returns: Vector3*
+
+Returns the [barycentric coordinate](https://mathworld.wolfram.com/BarycentricCoordinates.html) of a Vector3 on the triangle. A Vector3 located on the first vertex of the triangle will have a barycentric coordinate of (1, 0, 0); a Vector3 located on the second vertex will have a barycentric coordinate of (0, 1, 0); a Vector3 located on the third vertex will have a barycentric coordinate of (0, 0, 1). Vector3s lying inside the triangle will have a barycentric coordinate somewhere in the middle. If all components of a barycentric coordinate are in the range of [0, 1] you know the point is on the triangle.
+
+#### `ColTransformedModel::GetTransformMatrix()`
+
+*Returns: matrix*
+
+Returns the final transform matrix of a Transformed Model. This is the combination of both the model's orientation and position.
+
+#### `ColLine::Length()`
+
+*Returns: real*
+
+Calculates the length of the line.
+
+#### `ColLine::NearestConnectionToLine(line)`
+
+*Returns: ColLine*
+
+Calculates the shortest connecting line between two lines.
+
+#### `ColLine::NearestConnectionToRay(line)`
+
+*Returns: ColLine*
+
+Calculates the shortest connecting line between the line and a Ray.
