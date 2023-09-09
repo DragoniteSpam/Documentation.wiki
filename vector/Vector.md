@@ -42,6 +42,12 @@ Returns a string representation of the Vector. It's basically the notation you'd
 
 Sets the fields of a Vector. Arguments work the same as the constructors.
 
+### `::Clone()`
+
+*Returns: Vector*
+
+Returns a copy of the Vector.
+
 ### `::AsLinearArray()`
 
 *Returns: array*
