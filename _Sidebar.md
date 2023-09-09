@@ -2,12 +2,13 @@
 
 [[Documentation Home|Home]]
 
-## [[3D Collisions]]
+## [[3D Collisions|Collisions]]
 
- - [[Collisions Overview|Collisions]]
- - [[Collision Shapes|CollisionShapes]]
- - [[Collision Objects and Worlds|CollisionWorlds]]
- - [[Examples and best practices|CollisionEtc]]
+ - [[Overview|Collisions]]
+ - [[Shapes|CollisionShapes]]
+ - [[Objects and Worlds|CollisionWorlds]]
+ - [[Misc stuff|CollisionMisc]]
+ - [[Examples and best practices|CollisionSupplemental]]
 
 ## [[Emu]]
 <details><summary><b>Classes</b></summary>
