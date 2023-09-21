@@ -153,6 +153,8 @@ Sets the functions that the graph will be drawn with. Forces a redraw.
 
 *Returns: itself*
 
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
 | start          | real           | The starting value of `t` to sample from on the graph; defaults to the current start value |
 | finish         | real           | The ending value of `t` to sample from on the graph; defaults to the current finish value |
 | step           | real           | The interval to sample from on the graph; defaults to the current step size |
