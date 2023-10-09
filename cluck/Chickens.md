@@ -19,6 +19,8 @@ The documentation for **Luminous Chickens** can be found on the following pages:
  - The project can be found on itch.io [here](https://dragonite.itch.io/chickens).
  - I'll add a link to the GameMaker Marketplace whenever I get around to setting that up.
 
+The Itch page contains an HTML5 demo, which you can run if you're curious about performance. It performs pretty well.
+
 ## Notes
 
  - Knowledge of how 3D lighting works is strongly recommended. See the [[About Lighting|ChickenLighting]] page.

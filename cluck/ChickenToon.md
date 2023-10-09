@@ -11,7 +11,7 @@ The documentation for **Luminous Chickens** can be found on the following pages:
 
  - The project can be found on itch.io [here](https://dragonite.itch.io/cartoon-chickens). It's a paid asset, priced at $5. (Luminous Chickens itself is still free.)
 
-Toon Chickens was written using **GameMaker Studio 2.3.** You can make the code work in previous versions, but at this point in time I recommend just using 2.3.
+The Itch page contains an HTML5 demo, which you can run if you're curious about performance. It performs pretty well.
 
 ## Notes
 
@@ -20,10 +20,8 @@ Toon Chickens was written using **GameMaker Studio 2.3.** You can make the code 
 
 ## Credits
 
- - The chicken icon, walking sprite, and chicken model was created by [@alemunin](https://twitter.com/alemunin)
- - The other 3D meshes in the demo were created by [kenney.nl](https://kenney.nl/assets/nature-kit)
- - The skybox in the demo was created by [Spiney](https://opengameart.org/content/cloudy-skyboxes)
+ - The chicken icon and walking sprite was created by [@alemunin](https://twitter.com/alemunin)
+ - The skybox and 3D meshes in the demo were created by the excellent [synty studios](https://syntystore.com/)
+ - The planet image maps came from somewhere on [NASA's Jet Propulsion Laboratory gallery](https://www.jpl.nasa.gov/)
 
-[[media/toon0.png]]
-
-[[media/toon1.png]]
+[[media/cartoon.png]]
