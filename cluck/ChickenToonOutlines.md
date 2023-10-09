@@ -39,6 +39,18 @@ Bind the Chickens render targets so they can be used. Call this before you do an
 
 You should do this before calling `draw_clear(...)` on your main surface, assuming you don't want the contents to be carried over from whatever you drew on them last.
 
+### cluck_mrt_clear(cluck_mrt, color*, alpha*)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| cluck_mrt      | a mrt struct   | The Chickens MRT struct you want to begin writing to |
+| color          | color          | The color you want to clear the surfaces to (defaults to black) |
+| alpha          | number         | The alpha you want to clear the surfaces to (defaults to 1) |
+
+Clear the Chickens MRT surfaces. Analogous to calling one of the `draw_clear` functions. Do this before you start drawing things with a shader that uses MRT.
+
 ### cluck_apply_post(shader, cluck_mrt)
 
 *Returns: N/A*
