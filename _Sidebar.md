@@ -80,7 +80,8 @@
 <details><summary><b>Toon Chickens</b></summary>
 
  - [[Toon Shaders|ChickenToon]]
- - [[Functions|ChickenToonFunctions]]
+ - [[Main Functions|ChickenToonFunctions]]
+ - [[Outlines|ChickenToonOutlines]]
  - [[How Toon Shading Works|ChickenToonLighting]]
 
 </details>
