@@ -16,10 +16,8 @@ The documentation for **Luminous Chickens** can be found on the following pages:
 
 ### Links
 
- - The project can be found on itch.io [here](https://dragonite.itch.io/luminous-chicken-3d-lighting-shaders-for-gamemaker).
+ - The project can be found on itch.io [here](https://dragonite.itch.io/chickens).
  - I'll add a link to the GameMaker Marketplace whenever I get around to setting that up.
-
-Luminous Chickens was written using **GameMaker Studio 2.3.** You can make the code work in previous versions, but at this point in time I recommend just using 2.3.
 
 ## Notes
 
@@ -28,9 +26,8 @@ Luminous Chickens was written using **GameMaker Studio 2.3.** You can make the c
 ## Credits
 
  - The chicken icon and walking sprite was created by [@alemunin](https://twitter.com/alemunin)
- - The 3D meshes in the demo were created by [kenney.nl](https://kenney.nl/assets/nature-kit)
- - The skybox in the demo was created by [Spiney](https://opengameart.org/content/cloudy-skyboxes)
+ - The skybox and 3D meshes in the demo were created by the excellent [synty studios](https://syntystore.com/)
 
-[[media/screenshot0.png]]
+[[media/luminous.png]]
 
 [[media/teapot.png|height=120]]
