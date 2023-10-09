@@ -1,10 +1,21 @@
 **Toon Chickens** is an extended version of my [[3D lighting shaders|Chickens]]. It supports the same directional, point, and spot lights, but applies a [toon shader effect](https://en.wikipedia.org/wiki/Cel_shading) (also known as "cel shading") to the final image.
 
+### What's Included
+
+ - All of the stuff which Luminous Chickens includes: light types, ambient light, fog, etc
+ - Adjust lighting levels using a ramp texture, allowing you to create stepwise lighting
+ - Optionally use the vertical axis of the ramp texture
+ - Optional outlines, which you may set the opacity and color for (see screenshots)
+ - Works on both Windows and Linux, and probably most other platforms; HTML5 mostly works, except for outlines
+
+[[media/cartoon.png]]
+
 ### Documentation
 
 The documentation for **Luminous Chickens** can be found on the following pages:
 
- - [[API Functions|ChickenToonFunctions]]
+ - [[Main API Functions|ChickenToonFunctions]]
+ - [[Outlines|ChickenToonOutlines]]
  - [[About Toon Shaders|ChickenToonLighting]]
 
 ### Links
@@ -23,5 +34,3 @@ The Itch page contains an HTML5 demo, which you can run if you're curious about 
  - The chicken icon and walking sprite was created by [@alemunin](https://twitter.com/alemunin)
  - The skybox and 3D meshes in the demo were created by the excellent [synty studios](https://syntystore.com/)
  - The planet image maps came from somewhere on [NASA's Jet Propulsion Laboratory gallery](https://www.jpl.nasa.gov/)
-
-[[media/cartoon.png]]
