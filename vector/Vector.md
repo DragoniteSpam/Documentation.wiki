@@ -209,6 +209,14 @@ Unlike with `::Lerp()`, in this case `amount` is an exact value and not a propor
 
 This is incredibly useful for linear motion in games if you want to make sure something stops at a certain position.
 
+### `::Slerp(vec, amount)`
+
+*Returns: Vector*
+
+Yes, "slerp" is pronounced the way you think it is. It's short for "spherical lerp."
+
+Interpolates the vector to the target as a direction, rather than a coordinate. You can also think of it as interpolating the angle between two vectors. See [the Wikipedia page](https://en.wikipedia.org/wiki/Slerp) for a weird nerd explanation.
+
 ### `::Angle(vec)`
 
 *Returns: real*
