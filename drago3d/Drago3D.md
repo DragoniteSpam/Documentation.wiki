@@ -33,16 +33,16 @@ If you know what the old D3D primitive functions were like, these are exactly th
 
 There's a minor difference in that you're now allowed to specify the vertex color and alpha, where in the original functions this was not possible. The color and alpha arguments are optional and will default to the current draw color.
 
-### `d3d_draw_block(x1, y1, z1, x2, y2, z2, tex, hrepeat, vrepeat, color*, alpha*)
-### `d3d_draw_cone(x1, y1, z1, x2, y2, z2, tex, closed, steps, hrepeat, vrepeat, color*, alpha*)
-### `d3d_draw_cylinder(x1, y1, z1, x2, y2, z2, tex, closed, steps, hrepeat, vrepeat, color*, alpha*)
-### `d3d_draw_ellipsoid(x1, y1, z1, x2, y2, z2, tex, steps, hrepeat, vrepeat, color*, alpha*)
-### `d3d_draw_floor(x1, y1, z1, x2, y2, z2, tex, hrepeat, vrepeat, color*, alpha*)
-### `d3d_draw_wall(x1, y1, z1, x2, y2, z2, tex, hrepeat, vrepeat, color*, alpha*)
+    d3d_draw_block(x1, y1, z1, x2, y2, z2, tex, hrepeat, vrepeat, color*, alpha*)
+    d3d_draw_cone(x1, y1, z1, x2, y2, z2, tex, closed, steps, hrepeat, vrepeat, color*, alpha*)
+    d3d_draw_cylinder(x1, y1, z1, x2, y2, z2, tex, closed, steps, hrepeat, vrepeat, color*, alpha*)
+    d3d_draw_ellipsoid(x1, y1, z1, x2, y2, z2, tex, steps, hrepeat, vrepeat, color*, alpha*)
+    d3d_draw_floor(x1, y1, z1, x2, y2, z2, tex, hrepeat, vrepeat, color*, alpha*)
+    d3d_draw_wall(x1, y1, z1, x2, y2, z2, tex, hrepeat, vrepeat, color*, alpha*)
 
 In addition, there's a convenience function for drawing a sphere with a radius rather than an ellipsoid. Here the `hrepeat` and `vrepeat` arguments default to 1, and the `steps` argument defaults to 32.
 
-### `d3d_draw_sphere(x, y, z, r, tex, hrepeat*, vrepeat*, steps*, color*, alpha*)
+    d3d_draw_sphere(x, y, z, r, tex, hrepeat*, vrepeat*, steps*, color*, alpha*)
 
 Lastly, each of these shapes has a "simple" version, which omits the arguments that are used less often in favor of even more performance:
 
@@ -52,13 +52,13 @@ Lastly, each of these shapes has a "simple" version, which omits the arguments t
 - `alpha` arguments default to 1
 - In `d3d_draw_floor_simple`, all four corners of the tile use the same `z` value
 
-### `d3d_draw_block_simple(x1, y1, z1, x2, y2, z2, tex)
-### `d3d_draw_cone_simple(x1, y1, z1, x2, y2, z2, tex, closed)
-### `d3d_draw_cylinder_simple(x1, y1, z1, x2, y2, z2, tex, closed)
-### `d3d_draw_ellipsoid_simple(x1, y1, z1, x2, y2, z2, tex)
-### `d3d_draw_floor_simple(x1, y1, x2, y2, z, tex)
-### `d3d_draw_sphere_simple(x, y, z, r, tex)
-### `d3d_draw_wall_simple(x1, y1, z1, x2, y2, z2, tex)
+    d3d_draw_block_simple(x1, y1, z1, x2, y2, z2, tex)
+    d3d_draw_cone_simple(x1, y1, z1, x2, y2, z2, tex, closed)
+    d3d_draw_cylinder_simple(x1, y1, z1, x2, y2, z2, tex, closed)
+    d3d_draw_ellipsoid_simple(x1, y1, z1, x2, y2, z2, tex)
+    d3d_draw_floor_simple(x1, y1, x2, y2, z, tex)
+    d3d_draw_sphere_simple(x, y, z, r, tex)
+    d3d_draw_wall_simple(x1, y1, z1, x2, y2, z2, tex)
 
 ## Other Stuff
 
