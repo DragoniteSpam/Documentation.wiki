@@ -52,6 +52,8 @@ Lastly, each of these shapes has a "simple" version, which omits the arguments t
 - `alpha` arguments default to 1
 - In `d3d_draw_floor_simple`, all four corners of the tile use the same `z` value
 
+This skips out the cache lookup step and can improve performance by 10% or more.
+
     d3d_draw_block_simple(x1, y1, z1, x2, y2, z2, tex)
     d3d_draw_cone_simple(x1, y1, z1, x2, y2, z2, tex, closed)
     d3d_draw_cylinder_simple(x1, y1, z1, x2, y2, z2, tex, closed)
