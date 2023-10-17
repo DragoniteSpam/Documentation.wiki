@@ -66,6 +66,10 @@ I "fixed" the texture mapping on the tops and bottoms of cylinders and cones.
 
 [[media/cylinders.png|width=720]]
 
+## Should You Use This In A Finished Game?
+
+Ideally you only use this thing for blocking out levels and replace everything with proper 3D meshes when you're finished, but if you really want to use this in production I can't stop you. It's better than the original d3d, at least.
+
 ## Using this with shaders
 
 These should work with the default GameMaker shader. If you want to use your own, the vertex format is `position`, `normal`, `color`, `texture`, which is what 95% of you are probably using anyway.

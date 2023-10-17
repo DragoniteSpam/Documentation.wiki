@@ -17,6 +17,7 @@ This is where I'll be putting the documentation for all of the things that I mak
 Smaller projects:
 
  - [[Collections]] - garbage-collected ds_lists
+ - [[Drago3D]] - A (significantly) better version of the old d3d compatibility functions
  - [[Easings]] - easing curves in GameMaker (an interface for Animation Curves)
  - [[File Dropper|FileDropper]] - drag and drop files onto the program window
  - [[Graph.GMowL]] - graphing equations in GameMaker
