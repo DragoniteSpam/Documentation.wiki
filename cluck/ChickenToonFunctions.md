@@ -34,7 +34,7 @@ You can use other ramp textures to adjust the lighting, though. I'm a fan of usi
 
 [[media/ramp2d.png]]
 
-### cluck_set_toon_index(index)
+### cluck_set_toon_ramp_index(index)
 
 *Returns: N/A*
 
