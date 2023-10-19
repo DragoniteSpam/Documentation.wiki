@@ -82,7 +82,7 @@ There are a few extra settings you can configure for outlines.
 | :-             | :-             | :- |
 | strength       | number (0 to 1)| The strength of the outline |
 
-Use this function to set the strength (i.e. the transparency) of the outline used with `shd_cluck_toon_outline`. It will have no effect with `shd_cluck_toon_outline`. A strength of 0 will mean the outline is not visible, and a strength of 1 will mean the outline is fully opaque.
+Use this function to set the strength (i.e. the transparency) of the outline used with `shd_cluck_post_outline`. It will have no effect with `shd_cluck_toon`. A strength of 0 will mean the outline is not visible, and a strength of 1 will mean the outline is fully opaque.
 
 ### cluck_set_toon_outline_sensitivity(sensitivity)
 
