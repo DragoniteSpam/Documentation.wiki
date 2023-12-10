@@ -115,3 +115,39 @@ The **radius** is the maximum distance from the light which the light will have 
 | index          | number (integer) | The index of the light source to disable (0 through 16) |
 
 Disable a light at a specific index.
+
+## Specular Lights
+
+At some point I decided it'd be fun to add a bit of code for [specular reflections](https://lettier.github.io/3d-game-shaders-for-beginners/blinn-phong.html) too.
+
+### cluck_set_spec_camera_position(x, y, z)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| x              | number         | X |
+| y              | number         | Y |
+| z              | number         | Z |
+
+Defines the camera position used for specular reflections. Ought to be set whenever you move the camera and before `cluck_apply`.
+
+### cluck_set_spec_strength(strength)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| strength       | number         | Should be a value between 0 and 1 |
+
+Sets the strength of the specular reflections. You can think of this as the opacity of the highlight.
+
+### cluck_set_spec_exponent(exponent)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| exponent       | number         | Generally a value around 32 or so is good |
+
+Sets the exponent used in the specular reflections; a lower value means the specular reflections will be more spread out over the surface, while a higher value will cause the reflections to be more focused.
