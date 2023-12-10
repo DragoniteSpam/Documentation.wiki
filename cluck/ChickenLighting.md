@@ -15,3 +15,5 @@ I've spent a *lot* of time in the past making YouTube videos about how simple 3D
 [![YouTube](https://i.ytimg.com/vi/nk2rLJOdLKE/hqdefault.jpg)](https://youtu.be/nk2rLJOdLKE)
 
 [![YouTube](https://i.ytimg.com/vi/7dKS_cXcnQ4/hqdefault.jpg)](https://youtu.be/7dKS_cXcnQ4)
+
+[![YouTube](https://i.ytimg.com/vi/Gi_sRj-rJtI/hqdefault.jpg)](https://youtu.be/Gi_sRj-rJtI)
