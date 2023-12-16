@@ -24,7 +24,7 @@ It's pretty simple.
 
 The only important function in the whole thing (unless you prefer to use the DLL version). Pass in an array of sprites, and the function will attempt to pack them into a rectangular atlas.
 
-The `stride` value determines the precision at which the system will attempt to pack sprites. Lower values mean sprites may end up closer together, but will take much longer. Higher values will be faster, but may waste space. Generally, a stride value of (`the smallest dimension of your sprites` + `padding`) will be a good compromise. Eg if all of your sprites are 16x16 and your padding value is 4, then a stride value of 20 will be fast enough without wasting s pace.
+The `stride` value determines the precision at which the system will attempt to pack sprites. Lower values mean sprites may end up closer together, but will take much longer. Higher values will be faster, but may waste space.
 
 This function will return a struct, which contains a few things.
 
