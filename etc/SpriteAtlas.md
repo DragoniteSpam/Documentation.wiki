@@ -20,8 +20,11 @@ It's pretty simple.
 | :-             | :-             | :- |
 | sprite_array   | array of sprite assets | An array of all of the sprites which you would like to pack. If a sprite has multiple subimages, they will all be packed. |
 | padding        | number (integer) | The amount of padding space between sprites (I recommend a value of 2) |
+| stride         | number (integer) | The precision at which the system will attempt to pack sprites; see below for an explanation. Optional; defaults to 4 |
 
 The only important function in the whole thing (unless you prefer to use the DLL version). Pass in an array of sprites, and the function will attempt to pack them into a rectangular atlas.
+
+The `stride` value determines the precision at which the system will attempt to pack sprites. Lower values mean sprites may end up closer together, but will take much longer. Higher values will be faster, but may waste space. Generally, a stride value of (`the smallest dimension of your sprites` + `padding`) will be a good compromise. Eg if all of your sprites are 16x16 and your padding value is 4, then a stride value of 20 will be fast enough without wasting s pace.
 
 This function will return a struct, which contains a few things.
 
