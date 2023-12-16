@@ -20,7 +20,6 @@ It's pretty simple.
 | :-             | :-             | :- |
 | sprite_array   | array of sprite assets | An array of all of the sprites which you would like to pack. If a sprite has multiple subimages, they will all be packed. |
 | padding        | number (integer) | The amount of padding space between sprites (I recommend a value of 2) |
-| borders        | boolean        | Whether or not to repeat pixels along the borders of sprites (I recommend setting this to true) |
 
 The only important function in the whole thing (unless you prefer to use the DLL version). Pass in an array of sprites, and the function will attempt to pack them into a rectangular atlas.
 
