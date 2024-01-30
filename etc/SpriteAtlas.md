@@ -12,7 +12,7 @@ It's on Itch:
 
 It's pretty simple.
 
-### sprite_atlas_pack(sprite_array, padding, borders)
+### sprite_atlas_pack(sprite_array, padding, *stride, *force_po2)
 
 *Returns: array of structs (see description)*
 
@@ -21,6 +21,7 @@ It's pretty simple.
 | sprite_array   | array of sprite assets | An array of all of the sprites which you would like to pack. If a sprite has multiple subimages, they will all be packed. |
 | padding        | number (integer) | The amount of padding space between sprites (I recommend a value of 2) |
 | stride         | number (integer) | The precision at which the system will attempt to pack sprites; see below for an explanation. Optional; defaults to 4 |
+| force_po2      | boolean          | Whether or not the output image should be a power of 2 in size. Optional; defaults to false |
 
 The only important function in the whole thing (unless you prefer to use the DLL version). Pass in an array of sprites, and the function will attempt to pack them into a rectangular atlas.
 
@@ -44,7 +45,7 @@ This function will return a struct, which contains a few things.
 | w              | number         | The width of the sprite (in pixel coordinates) |
 | h              | number         | The height of the sprite (in pixel coordinates) |
 
-#### sprite_atlas_pack_dll(sprite_array, padding, borders)
+#### sprite_atlas_pack_dll(sprite_array, padding, *borders, *force_po2)
 
 The same function as above, but executed in a DLL. This should be much faster. Only works on Windows. The inputs and outputs are the same.
 
