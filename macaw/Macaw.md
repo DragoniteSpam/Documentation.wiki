@@ -1,4 +1,4 @@
-Sometimes in games, you find yourself wanting to generate [Perlin noise](https://en.wikipedia.org/wiki/Perlin_noise). Here's a little library that does that for you!
+Sometimes in games, you find yourself wanting to generate [various kinds](https://en.wikipedia.org/wiki/Pink_noise) [of noise](https://en.wikipedia.org/wiki/Perlin_noise). Here's a little library that does that for you!
 
 See [here](MacawRecommendations) for some recommended usage.
 
@@ -26,6 +26,7 @@ Note that the same seed will produce different random results in the GML and DLL
 
 ### macaw_generate(w, h, octaves, amplitude)
 ### macaw_generate_dll(w, h, octaves, amplitude)
+### macaw_generate_shader(w, h, smoothness, amplitude)
 
 *Returns: struct*
 
@@ -33,10 +34,10 @@ Note that the same seed will produce different random results in the GML and DLL
 | :-             | :-             | :- |
 | w              | integer        | The width of the noise field |
 | h              | integer        | The height of the noise field |
-| octaves        | integer        | The number of generation octaves to run |
+| octaves (or smoothness) | integer (or a real for smoothness) | The number of generation octaves to run (CPU) or the smoothness value (shader) |
 | amplitude      | number         | The maximum value in the noise field |
 
-You can probably guess what the difference between these two functions are. (Hint: one runs in a DLL.)
+You can probably guess what the difference between these three functions are. (Hint: one runs in a DLL and one of them runs in a shader.)
 
 This is where the interesting part happens. It will return a struct containing:
 
@@ -86,7 +87,7 @@ Converts the noise buffer to a sprite. As with all runtime sprites, remember to 
 
 *Returns: vertex buffer*
 
-Converts the noise buffer to a (non-frozen) vertex buffer. This is probably not something you'll be using very often. The vertex format used contains only a 3D position - no normal, color, or texture information is included. I use this for showing off Perlin noise for use in terrain building in the demo program, but if you're planning on using this in an actual game you'll likely need more than that.
+Converts the noise buffer to a (non-frozen) vertex buffer. This is probably not something you'll be using very often. The vertex format used contains only a 3D position - no normal, color, or texture information is included. I use this for showing off noise for use in terrain building in the demo program, but if you're planning on using this in an actual game you'll likely need more than that.
 
 If you do invoke this for whatever reason, as with all vertex buffers, remember to delete it when you're finished with it.
 
