@@ -8,6 +8,8 @@ To get started, download the YYMP from any of the sources listed and import it i
 
 [[Cartoon Chickens|ChickenToon]] is a paid add-on that you can use to enable toon shading in your 3D scenes.
 
+[[Shadow Chickens|ChickenShadow]] is a paid add-on that you can use to cast shadows in your 3D scene.
+
 ### What's Included
 
  - Directional lights - defined by an XYZ direction vector and a light color
