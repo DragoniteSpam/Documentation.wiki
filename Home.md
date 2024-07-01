@@ -8,6 +8,7 @@ This is where I'll be putting the documentation for all of the things that I mak
  - [[Lorikeet]] - indexed color palette swapping in GameMaker
  - [[Luminous Chickens|Chickens]] - 3D lighting shaders for GameMaker
    - [[Cartoon Chickens|ChickenToon]] - 3D toon shaders for GameMaker
+   - [[Shadow Chickens|ChickenShadow]] - 3D directional shadow shaders for GameMaker
  - [[Macaw]] - Perlin noise generation
  - [[Magpie]] - generic inventory system
  - [[MapGen]] - create a network of important locations over a map image, for pathfinding or other purposes

@@ -86,6 +86,14 @@
 
 </details>
 
+<details><summary><b>Shadow Chickens</b></summary>
+
+ - [[Shadow Chickens|ChickenShadow]]
+ - [[Main Functions|ChickenShadowFunctions]]
+ - [[How Toon Shading Works|ChickenShadowLighting]]
+
+</details>
+
 ## [[Magpie Inventory|Magpie]]
 
 <details><summary><b>Contents</b></summary>
