@@ -16,6 +16,8 @@ Create a shadowmap data structure.
 
 The resolution is the size of the shadowmap. This is up to you, but 2048 seems to be the sweet spot. Use a resolution like 512 to make it look like your game came out in 2004. Use a resolution like 8192 if you like wasting VRAM and fill rate.
 
+[[media/shadowmapsize.png]]
+
 Shadowmaps have to be rendered from the point of view of the light in question. It might help to imagine a directional light as an object in space, in which case the **view matrix** would be the inverse of the light's world matrix. The **projection matrix** for directional lights should be an orthographic projection with a width and height large enough to encompass what the camera can see, and clipping planes wide enough to encompass the scene.
 
 There's a bit of an art to figuring out how to best fit your shadowmap to the screen (see below).
