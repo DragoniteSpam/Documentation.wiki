@@ -33,9 +33,12 @@ If you know what the old D3D primitive functions were like, these are exactly th
 
 There's a minor difference in that you're now allowed to specify the vertex color and alpha, where in the original functions this was not possible. The color and alpha arguments are optional and will default to the current draw color.
 
+Some functions will take a "start" and an "end" color and alpha. Those arguments are also optional. If a "start" color or alpha is given but "end" is not, the whole shape will use the same color.
+
     d3d_draw_block(x1, y1, z1, x2, y2, z2, tex, hrepeat, vrepeat, color*, alpha*)
+    d3d_draw_capsule(x1, y1, z1, x2, y2, z2, tex, closed, steps, hrepeat, vrepeat, color1*, alpha1*, color2*, alpha2*)
     d3d_draw_cone(x1, y1, z1, x2, y2, z2, tex, closed, steps, hrepeat, vrepeat, color*, alpha*)
-    d3d_draw_cylinder(x1, y1, z1, x2, y2, z2, tex, closed, steps, hrepeat, vrepeat, color*, alpha*)
+    d3d_draw_cylinder(x1, y1, z1, x2, y2, z2, tex, closed, steps, hrepeat, vrepeat, color1*, alpha1*, color2*, alpha2*)
     d3d_draw_ellipsoid(x1, y1, z1, x2, y2, z2, tex, steps, hrepeat, vrepeat, color*, alpha*)
     d3d_draw_floor(x1, y1, z1, x2, y2, z2, tex, hrepeat, vrepeat, color*, alpha*)
     d3d_draw_wall(x1, y1, z1, x2, y2, z2, tex, hrepeat, vrepeat, color*, alpha*)
@@ -43,6 +46,14 @@ There's a minor difference in that you're now allowed to specify the vertex colo
 In addition, there's a convenience function for drawing a sphere with a radius rather than an ellipsoid. Here the `hrepeat` and `vrepeat` arguments default to 1, and the `steps` argument defaults to 32.
 
     d3d_draw_sphere(x, y, z, r, tex, hrepeat*, vrepeat*, steps*, color*, alpha*)
+
+There's also a 3D "line" shape, or at least a capsule rotated on its side that generally looks like a line if you don't make it too wide. The idea of [a line with a radius](https://www.youtube.com/watch?v=SK8_FSn3BgE) is rather silly but I figured if you didn't want that you'd just use a line primitive so anyway the radius defaults to 4.
+
+    d3d_draw_line(x1, y1, z1, x2, y2, z2, radius*, color1*, alpha1*, color2*, alpha2*)
+
+And a polyline function, if you feel like getting fancy. Pass it an array of `{ x, y, z }` structs and have it connect them with lines. `color` and `alpha` properties are optional.
+
+    d3d_draw_polyline(points, radius*, default_color*, default_alpha*)
 
 Lastly, each of these shapes has a "simple" version, which omits the arguments that are used less often in favor of even more performance:
 
@@ -55,6 +66,7 @@ Lastly, each of these shapes has a "simple" version, which omits the arguments t
 This skips out the cache lookup step and can improve performance by 10% or more.
 
     d3d_draw_block_simple(x1, y1, z1, x2, y2, z2, tex)
+    d3d_draw_capsule_simple(x1, y1, z1, x2, y2, z2, tex)
     d3d_draw_cone_simple(x1, y1, z1, x2, y2, z2, tex, closed)
     d3d_draw_cylinder_simple(x1, y1, z1, x2, y2, z2, tex, closed)
     d3d_draw_ellipsoid_simple(x1, y1, z1, x2, y2, z2, tex)
