@@ -12,7 +12,7 @@ It's on Itch:
 
 It's pretty simple.
 
-### sprite_atlas_pack(sprite_array, padding, *stride, *force_po2)
+### sprite_atlas_pack(sprite_array, padding, *stride = 4, *force_po2 = true)
 
 *Returns: array of structs (see description)*
 
@@ -45,7 +45,7 @@ This function will return a struct, which contains a few things.
 | w              | number         | The width of the sprite (in pixel coordinates) |
 | h              | number         | The height of the sprite (in pixel coordinates) |
 
-#### sprite_atlas_pack_dll(sprite_array, padding, *borders, *force_po2)
+#### sprite_atlas_pack_dll(sprite_array, padding, *stride = 4, *force_po2 = true)
 
 The same function as above, but executed in a DLL. This should be much faster. Only works on Windows. The inputs and outputs are the same.
 
