@@ -61,7 +61,7 @@ Neither of these two things sound like real words anymore.
 
 In almost all cases, this is going to be your floor, or something like a floor, and your surface normal is going to be your up vector with a distance of 0 to the origin.
 
-Planes are also used in [camera frustum culling](CollisionMisc) to construct the camera frustum.
+Planes are also used in [camera frustum culling](CollisionWorlds) to construct the camera frustum.
 
 #### `new ColTriangle(a, b, c)`
 
@@ -216,7 +216,7 @@ Some shapes have a few methods unique to them.
 
 *Returns: `EFrustumResults` constant*
 
-Checks if a Point, Sphere, or AABB is contained within a Frustum. For purposes of speed AABBs are not checked precisely, but rather with their bounding sphere. See [[Frustum Culling|CollisionEtc]] for more information.
+Checks if a Point, Sphere, or AABB is contained within a Frustum. For purposes of speed AABBs are not checked precisely, but rather with their bounding sphere. See [[Frustum Culling|CollisionWorlds]] for more information.
 
 #### `ColSphere::NearestPoint(vec3)`
 #### `ColAABB::NearestPoint(vec3)`
