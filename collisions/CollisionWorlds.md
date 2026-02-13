@@ -12,7 +12,7 @@ Other types of hierarchies exist. I might implement others if I get really bored
 
 This is the one I recommend using most of the time. In my testing it was up to ten times faster than the other spatial hierarchies.
 
-This world tyep doesn't partition space, but attaches a GameMaker instance to each shape which allows for extremely fast overlap tests to narrow down the instances worth checking individually. The GameMaker instances should be automatically deleted when the `ColWorldGameMaker` gets picked up by the garbage collector, and you otherwise shouldn't have to worry about them.
+This world type doesn't partition space, but attaches a GameMaker instance to each shape which allows for extremely fast overlap tests to narrow down the instances worth checking individually. The GameMaker instances should be automatically deleted when the `ColWorldGameMaker` gets picked up by the garbage collector, and you otherwise shouldn't have to worry about them.
 
 However, there are a few things to consider:
 
