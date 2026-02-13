@@ -53,7 +53,7 @@ Exactly the same as an Octree, except instead of partitioning space on all three
 
 Rather than doing binary partitions on the world recursively, spatial hashes divide the world into chunks of a fixed size. This tends to work better than tree structures if you have a lot of small objects that are unlikely to occupy more than one chunk of space.
 
-**[[Frustum culling|CollisionEtc]] currently does not work on spatial hashes.**
+**[Frustum culling](https://en.wikipedia.org/wiki/Hidden-surface_determination#Viewing-frustum_culling) currently does not work on spatial hashes.**
 
 ## Worlds and Objects
 
