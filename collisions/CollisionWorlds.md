@@ -188,7 +188,7 @@ Raycasts will be infinite by default, but if you only care about results that ar
 | :-             | :-             | :- |
 | frustum        | ColCameraFrustum | The camera frustum you want to get the objects contained within |
 
-Used for [[frustum culling]]. This is usually used so that you can only render objects that are within view of a camera.
+Used for [frustum culling](https://en.wikipedia.org/wiki/Hidden-surface_determination#Viewing-frustum_culling). This is usually used so that you can only render objects that are within view of a camera.
 
 All objects visible to the camera **will** be included, but some that are outside but close to the boundary may also be. The culling results are imprecise, trading accuracy for speed. Culling is performed on the world hierarchy, rather than individual objects. This means that objects that are in parts of the hierarchy that are partially inside the camera frustum will be included, even if they themselves are not visible to the camera. Frustum culling itself is not the cheapest operation, and in a lot of cases, precise frustum culling is slower than actually just drawing everything.
 
