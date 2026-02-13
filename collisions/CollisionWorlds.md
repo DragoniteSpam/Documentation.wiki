@@ -4,9 +4,22 @@ Having a loose assortment of collision shapes that can check against each other 
 
 You might consider just keeping a list or array with every shape in the game and checking for collisions by iterating over it, but in large collision worlds (or let's face it - this is GameMaker - not very large collision worlds) this will start to be a little slow. There's no sense in checking if two objects are in contact with each other if they're on opposite sides of the universe, so instead we can organize the world into some kind of spatial hierarchy so that we only have to deal with collisions between objects that are (relatively) close by.
 
-There are three kinds of spatial hierarchies available here: octrees, quadtrees, and spatial hashes. All three hierarchies allow you to cull out large chunks of the world for collision detection by only considering regions of space around the player, but the way they divide the space differs.
+There are four kinds of spatial hierarchies available here: octrees, quadtrees, spatial hashes, and GameMaker instance worlds. All four hierarchies allow you to cull out large chunks of the world for collision detection by only considering regions of space around the player, but the way they divide the space differs.
 
 Other types of hierarchies exist. I might implement others if I get really bored.
+
+### `new ColWorldGameMaker()`
+
+This is the one I recommend using most of the time. In my testing it was up to ten times faster than the other spatial hierarchies.
+
+This world tyep doesn't partition space, but attaches a GameMaker instance to each shape which allows for extremely fast overlap tests to narrow down the instances worth checking individually. The GameMaker instances should be automatically deleted when the `ColWorldGameMaker` gets picked up by the garbage collector, and you otherwise shouldn't have to worry about them.
+
+However, there are a few things to consider:
+
+ - You can only have one instance of `ColWorldGameMaker` in use at once, as the GameMaker instances used as a proxy for hit detection exist globally and will be picked up by every overlap test (although you can still use the shapes' groups/masks as usual)
+ - Raycasts have a hard cap of 100,000 on the distance they can cover on the XY plane, but they can still be functionally infinite on the Z axis
+ - Collecting objects inside a view frustum is slower than using a quadtree or octree if you collect a large number of instances. It's still pretty much always faster than drawing everything all the time, but if you have very dense collision worlds, it may be worth using a quad or octree in parallel just to run frustum operations on
+ - This is a new addition and while I haven't found any bugs in it, there may still be some bugs
 
 ### `new ColWorldOctree(bounds, depth)`
 
@@ -179,6 +192,4 @@ Used for [[frustum culling]]. This is usually used so that you can only render o
 
 All objects visible to the camera **will** be included, but some that are outside but close to the boundary may also be. The culling results are imprecise, trading accuracy for speed. Culling is performed on the world hierarchy, rather than individual objects. This means that objects that are in parts of the hierarchy that are partially inside the camera frustum will be included, even if they themselves are not visible to the camera. Frustum culling itself is not the cheapest operation, and in a lot of cases, precise frustum culling is slower than actually just drawing everything.
 
-There may also be duplicates in the last, because for whatever reason the array_unique function on desktop is [fiendishly slow](https://github.com/YoYoGames/GameMaker-Bugs/issues/1640). (Whenever that gets fixed I'll change it so that it filters out duplicates.)
-
-**Frustum culling only works with quadtrees and octrees. Spatial hashes will return an empty array.**
+**Frustum culling only works with quadtrees, octrees, and GameMaker instance worlds. Spatial hashes will return an empty array.**
