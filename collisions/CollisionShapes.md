@@ -138,7 +138,7 @@ While a sphere is defined by a radius around a single point, a **Capsule** is de
 | origin         | Vector3        | The origin point of the ray |
 | direction      | Vector3        | The direction of the ray |
 
-**Rays** are a type of line which extend infinitely in one direction. These aren't intended to be used directly in a collision world, but rather as a utility for things like bullet hitscan, ball trajectories, screen picking with the mouse, or other such operations. See the section on [[Raycasting|CollisionWorld]].
+**Rays** are a type of line which extend infinitely in one direction. These aren't intended to be used directly in a collision world, but rather as a utility for things like bullet hitscan, ball trajectories, screen picking with the mouse, or other such operations. See the section on [[Raycasting|CollisionWorlds]].
 
 ## Common Methods
 
@@ -173,7 +173,7 @@ It's mathematically possible to calculate if some combination of Meshes and Tran
 
 *Returns: boolean*
 
-Raycast into the shape. If a hit is detected and a RaycastHitInformation struct is supplied as an argument, information about the raycast hit will be written to the struct. Raycasts against Lines and other Rays will always return false. See [[Raycasting|CollisionWorld]] for more information.
+Raycast into the shape. If a hit is detected and a RaycastHitInformation struct is supplied as an argument, information about the raycast hit will be written to the struct. Raycasts against Lines and other Rays will always return false. See [[Raycasting|CollisionWorlds]] for more information.
 
 #### `::CheckObject(object)`
 
