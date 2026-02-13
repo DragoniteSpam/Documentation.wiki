@@ -7,7 +7,6 @@
  - [[Overview|Collisions]]
  - [[Shapes|CollisionShapes]]
  - [[Objects and Worlds|CollisionWorlds]]
- - [[Misc stuff|CollisionMisc]]
  - [[Examples and best practices|CollisionSupplemental]]
 
 ## [[Emu]]
